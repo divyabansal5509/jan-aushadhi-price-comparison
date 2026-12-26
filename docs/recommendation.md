@@ -47,8 +47,8 @@ Yearly saving is for one person taking one tablet a day, compared with the typic
 
 ## How sure I am
 
-- **Match accuracy is 95.3%** on 64 pairs I could verify, from a random sample of 100. The other 36 could not be verified.
-- With 64 pairs, the true figure is probably between about 87% and 98%.
+- **Match accuracy is 98.4%** on 63 pairs I could verify, from a random sample of 100. The other 37 could not be verified.
+- With 63 pairs, the true figure is probably between about 87% and 99%.
 - The 10 medicines in Step 2 depend on my "50 or more branded products" rule, so they are less certain.
 
 ## Risks
