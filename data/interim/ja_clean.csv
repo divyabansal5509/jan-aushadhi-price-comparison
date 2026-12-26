@@ -1,0 +1,524 @@
+drug_code,generic_name,salt,strength,release,pack,price,unit_price
+1488,Acarbose Tablets IP 25 mg,acarbose,25 mg,normal,10,40.0,4.0
+369,Acarbose Tablets IP 50 mg,acarbose,50 mg,normal,10,62.0,6.2
+1490,Acebrophylline Sustained Release Tablets 200 mg,acebrophylline,200 mg,slow,10,30.0,3.0
+516,Aceclofenac Sustained Release Tablets 200mg,aceclofenac,200 mg,slow,10,20.0,2.0
+2,Aceclofenac Tablets IP 100 mg,aceclofenac,100 mg,normal,10,8.0,0.8
+426,Acenocoumarol Tablets IP 2 mg,acenocoumarol,2 mg,normal,30,36.0,1.2
+768,Acetazolamide Tablets IP 250mg,acetazolamide,250 mg,normal,10,18.0,1.8
+2225,Acetylcysteine Effervescent Tablets 600mg,acetylcysteine effervescent,600 mg,normal,10,135.0,13.5
+539,Acetylcysteine Tablets 600 mg,acetylcysteine,600 mg,normal,10,32.0,3.2
+769,Acetylsalicylic Acid (Aspirin) Gastro- resistant Tablets IP 325mg,acetylsalicylic acid (aspirin),325 mg,gastro_resistant,14,8.0,0.5714285714285714
+1496,Aciclovir Dispersible Tablets IP 400 mg,aciclovir,400 mg,dispersible,5,30.0,6.0
+393,Aciclovir Dispersible Tablets IP 800 mg,aciclovir,800 mg,dispersible,5,44.0,8.8
+29,Aciclovir Tablets IP 400 mg,aciclovir,400 mg,normal,10,44.0,4.4
+1498,Acotiamide Tablets 100mg,acotiamide,100 mg,normal,10,73.0,7.3
+1898,Agomelatine Tablets 25 mg,agomelatine,25 mg,normal,10,66.0,6.6
+1236,Albendazole Tablets IP 400mg,albendazole,400 mg,normal,1,3.3,3.3
+2226,Alendronate Sodium Tablets USP 70mg,alendronate sodium,70 mg,normal,4,20.0,5.0
+1854,Alfuzosin Prolonged- release Tablets IP 10mg,alfuzosin,10 mg,slow,10,45.0,4.5
+336,Allopurinol Tablets IP 100 mg,allopurinol,100 mg,normal,10,11.0,1.1
+2222,Allopurinol Tablets IP 300 mg,allopurinol,300 mg,normal,10,30.0,3.0
+1257,Allylestrenol Tablets 5 mg,allylestrenol,5 mg,normal,10,33.0,3.3
+313,Alprazolam Tablets IP 0.25 mg,alprazolam,0.25 mg,normal,10,4.4,0.44000000000000006
+314,Alprazolam Tablets IP 0.5 mg,alprazolam,0.5 mg,normal,10,7.7,0.77
+1502,Amiodarone Tablets IP 100 mg,amiodarone,100 mg,normal,10,31.0,3.1
+430,Amiodarone Tablets IP 200 mg,amiodarone,200 mg,normal,10,59.0,5.9
+1903,Amisulpride Tablets IP 100 mg,amisulpride,100 mg,normal,10,40.0,4.0
+1904,Amisulpride Tablets IP 200 mg,amisulpride,200 mg,normal,10,70.0,7.0
+2223,Amisulpride Tablets IP 300mg,amisulpride,300 mg,normal,10,80.0,8.0
+784,Amisulpride Tablets IP 50mg,amisulpride,50 mg,normal,10,31.0,3.1
+786,Amitriptyline Hydrochloride Tablets IP 10mg,amitriptyline hydrochloride,10 mg,normal,10,6.6,0.6599999999999999
+785,Amitriptyline Hydrochloride Tablets IP 25mg,amitriptyline hydrochloride,25 mg,normal,15,8.8,0.5866666666666667
+1906,Amitriptyline Hydrochloride Tablets IP 50 mg,amitriptyline hydrochloride,50 mg,normal,10,15.0,1.5
+1905,Amitriptyline Hydrochloride Tablets IP 75 mg,amitriptyline hydrochloride,75 mg,normal,10,20.0,2.0
+2050,Amlodipine Tablet IP 10mg,amlodipine,10 mg,normal,10,10.0,1.0
+264,Amlodipine Tablets IP 5mg,amlodipine,5 mg,normal,10,5.5,0.55
+42,Amoxycillin Trihydrate Dispersible Tablets IP 125 mg,amoxycillin trihydrate,125 mg,dispersible,10,12.0,1.2
+788,Anastrozole Tablets IP 1mg,anastrozole,1 mg,normal,10,78.0,7.8
+1512,Apremilast Tablets 10mg,apremilast,10 mg,normal,10,80.0,8.0
+1513,Apremilast Tablets 20mg,apremilast,20 mg,normal,10,100.0,10.0
+1514,Apremilast Tablets 30 mg,apremilast,30 mg,normal,10,138.0,13.8
+1912,Aripiprazole Tablets IP 10 mg,aripiprazole,10 mg,normal,10,25.0,2.5
+1913,Aripiprazole Tablets IP 15 mg,aripiprazole,15 mg,normal,10,35.0,3.5
+1911,Aripiprazole Tablets IP 2.5 mg,aripiprazole,2.5 mg,normal,10,10.0,1.0
+1914,Aripiprazole Tablets IP 20 mg,aripiprazole,20 mg,normal,10,45.0,4.5
+1916,Aripiprazole Tablets IP 30 mg,aripiprazole,30 mg,normal,10,30.0,3.0
+1125,Aripiprazole Tablets IP 5mg,aripiprazole,5 mg,normal,10,14.0,1.4
+2376,Ashwagandha Tablets 250 mg,ashwagandha,250 mg,normal,60,50.0,0.8333333333333334
+790,Aspirin Enteric Coated Tablets IP 75mg,aspirin,75 mg,gastro_resistant,14,3.0,0.21428571428571427
+5,Aspirin Gastro- resistant Tablets IP 150 mg,aspirin,150 mg,gastro_resistant,14,5.0,0.35714285714285715
+793,Atenolol Tablets IP 25mg,atenolol,25 mg,normal,14,6.0,0.42857142857142855
+265,Atenolol Tablets IP 50 mg,atenolol,50 mg,normal,14,6.6,0.4714285714285714
+266,Atorvastatin Tablets IP 10mg,atorvastatin,10 mg,normal,10,8.8,0.8800000000000001
+267,Atorvastatin Tablets IP 20mg,atorvastatin,20 mg,normal,10,12.1,1.21
+456,Atorvastatin Tablets IP 40 mg,atorvastatin,40 mg,normal,10,22.0,2.2
+2076,Atorvastatin Tablets IP 5mg,atorvastatin,5 mg,normal,10,10.0,1.0
+2148,Atorvastatin Tablets IP 80mg,atorvastatin,80 mg,normal,10,35.0,3.5
+412,Azathioprine Tablets IP 50 mg,azathioprine,50 mg,normal,10,45.0,4.5
+1520,Azilsartan Medoxomil Tablets 40mg,azilsartan medoxomil,40 mg,normal,10,64.0,6.4
+49,Azithromycin 250 mg film coated Tablet IP,azithromycin,250 mg,normal,10,40.0,4.0
+48,Azithromycin Dispersible Tablets 100mg,azithromycin,100 mg,dispersible,10,27.0,2.7
+18,Azithromycin Tablets IP 250 mg,azithromycin,250 mg,normal,6,45.0,7.5
+72,Azithromycin Tablets IP 500 mg,azithromycin,500 mg,normal,3,42.0,14.0
+518,Baclofen Tablets IP 10 mg,baclofen,10 mg,normal,10,11.0,1.1
+2155,Benidipine Hydrochloride Tablets 4mg,benidipine hydrochloride,4 mg,normal,10,15.0,1.5
+1524,Bepotastine Besilate Tablets 10mg,bepotastine besilate,10 mg,normal,10,65.0,6.5
+1525,Betahistine Tablets IP 16 mg,betahistine,16 mg,normal,15,16.0,1.0666666666666667
+1526,Betahistine Tablets IP 24 mg,betahistine,24 mg,normal,15,24.0,1.6
+316,Betahistine Tablets IP 8 mg,betahistine,8 mg,normal,10,8.8,0.8800000000000001
+501,Betamethasone Sodium Phosphate Tablets IP 0.5 mg,betamethasone sodium phosphate,0.5 mg,normal,20,8.0,0.4
+806,Bicalutamide Tablets IP 50mg,bicalutamide,50 mg,normal,10,137.0,13.7
+1528,Bilastine Tablets 20 mg,bilastine,20 mg,normal,10,66.0,6.6
+673,Biotin Tablets 10mg,biotin,10 mg,normal,10,34.0,3.4
+180,Bisacodyl Tablets IP 5mg,bisacodyl,5 mg,normal,10,6.0,0.6
+1531,Bisoprolol Fumarate Tablets 2.5 mg,bisoprolol fumarate,2.5 mg,normal,10,22.0,2.2
+423,Bisoprolol Tablets 5 mg,bisoprolol,5 mg,normal,10,33.0,3.3
+1919,Bromocriptine Mesylate Tablets IP 1.25 mg,bromocriptine mesylate,1.25 mg,normal,10,35.0,3.5
+812,Bromocriptine Mesylate Tablets IP 2.5mg,bromocriptine mesylate,2.5 mg,normal,10,88.0,8.8
+1920,Bupropion Prolonged- release Tablets IP 150 mg,bupropion,150 mg,slow,10,45.0,4.5
+814,Cabergoline Tablets IP 0.5mg,cabergoline,0.5 mg,normal,4,170.0,42.5
+816,Calcium Acetate Tablets 667mg,calcium acetate,667 mg,normal,10,28.0,2.8
+1435,Capecitabine Tablets IP 500mg,capecitabine,500 mg,normal,10,250.0,25.0
+1152,Carbamazepine Prolonged-release Tablets IP 200mg,carbamazepine,200 mg,slow,10,15.0,1.5
+317,Carbamazepine Tablets IP 100 mg,carbamazepine,100 mg,normal,10,8.0,0.8
+318,Carbamazepine Tablets IP 200mg,carbamazepine,200 mg,normal,10,8.0,0.8
+505,Carbimazole Tablets IP 10 mg,carbimazole,10 mg,normal,100,77.0,0.77
+507,Carbimazole Tablets IP 5 mg,carbimazole,5 mg,normal,10,11.0,1.1
+2088,Carvedilol Phosphate Extended Release Tablets 10mg,carvedilol phosphate,10 mg,slow,10,17.0,1.7
+2089,Carvedilol Phosphate Extended Release Tablets 20mg,carvedilol phosphate,20 mg,slow,10,25.0,2.5
+2090,Carvedilol Tablets IP 12.5 mg,carvedilol,12.5 mg,normal,10,15.0,1.5
+424,Carvedilol Tablets IP 3.125 mg,carvedilol,3.125 mg,normal,10,7.7,0.77
+821,Carvedilol Tablets IP 6.25mg,carvedilol,6.25 mg,normal,10,7.7,0.77
+1241,Cefaclor Dispersible Tablets 250 mg,cefaclor,250 mg,dispersible,10,180.0,18.0
+51,Cefadroxil Dispersible Tablets 250mg,cefadroxil,250 mg,dispersible,10,17.0,1.7
+52,Cefadroxil Tablets IP 500 mg,cefadroxil,500 mg,normal,10,22.0,2.2
+54,Cefixime Tablets IP 100 mg,cefixime,100 mg,normal,10,28.0,2.8
+55,Cefixime Tablets IP 200 mg,cefixime,200 mg,normal,10,53.0,5.3
+65,Cefpodoxime Proxetil Dispersible Tablets 100 mg,cefpodoxime proxetil,100 mg,dispersible,10,40.0,4.0
+741,Cefpodoxime Proxetil Dispersible Tablets 50 mg,cefpodoxime proxetil,50 mg,dispersible,10,29.0,2.9
+66,Cefpodoxime Tablets IP 200 mg,cefpodoxime,200 mg,normal,10,70.0,7.0
+1987,Cefprozil Tablet 250 mg,cefprozil,250 mg,normal,10,150.0,15.0
+1986,Cefprozil Tablet 500 mg,cefprozil,500 mg,normal,6,180.0,30.0
+739,Cefuroxime Axetil Tablets IP 125mg,cefuroxime axetil,125 mg,normal,6,35.0,5.833333333333333
+78,Cefuroxime Axetil Tablets IP 250 mg,cefuroxime axetil,250 mg,normal,10,75.0,7.5
+79,Cefuroxime Axetil Tablets IP 500 mg,cefuroxime axetil,500 mg,normal,10,142.0,14.2
+80,Cephalexin Dispersible Tablets 125mg,cephalexin,125 mg,dispersible,10,21.0,2.1
+1280,Cetirizine Tablet 10 mg,cetirizine,10 mg,normal,10,8.0,0.8
+240,Cetrizine Hydrochloride Tablets IP 10mg,cetrizine hydrochloride,10 mg,normal,10,5.5,0.55
+1281,Chlordiazepoxide Tablets IP 10 mg,chlordiazepoxide,10 mg,normal,10,21.0,2.1
+1921,Chlordiazepoxide Tablets IP 25 mg,chlordiazepoxide,25 mg,normal,10,25.0,2.5
+305,Chloroquine Phosphate Tablets IP 250 mg,chloroquine phosphate,250 mg,normal,10,5.0,0.5
+1922,Chlorpromazine Tablets IP 100 mg,chlorpromazine,100 mg,normal,10,6.0,0.6
+1923,Chlorpromazine Tablets IP 50 mg,chlorpromazine,50 mg,normal,10,5.0,0.5
+832,Chlorthalidone Tablets IP 12.5mg,chlorthalidone,12.5 mg,normal,10,14.3,1.4300000000000002
+1283,Chlorthalidone Tablets IP 6.25 mg,chlorthalidone,6.25 mg,normal,10,18.7,1.8699999999999999
+1564,Cholecalciferol Chewable Tablets 60000 IU,cholecalciferol,60000 iu,chewable,4,16.5,4.125
+1565,Cilnidipine Tablets IP 10 mg,cilnidipine,10 mg,normal,10,16.5,1.65
+837,Cilnidipine Tablets IP 20mg,cilnidipine,20 mg,normal,10,19.8,1.98
+1566,Cilnidipine Tablets IP 5 mg,cilnidipine,5 mg,normal,10,11.0,1.1
+838,Cilostazol Tablets IP 50mg,cilostazol,50 mg,normal,10,66.0,6.6
+1285,Cinitapride Tablets 1 mg,cinitapride,1 mg,normal,10,30.0,3.0
+1112,Cinnarizine Tablets IP 25mg,cinnarizine,25 mg,normal,10,7.7,0.77
+1568,Cinnarizine Tablets IP 75mg,cinnarizine,75 mg,normal,10,15.0,1.5
+85,Ciprofloxacin Hydrochloride Tablets IP 250 mg,ciprofloxacin hydrochloride,250 mg,normal,10,11.0,1.1
+86,Ciprofloxacin Hydrochloride Tablets IP 500 mg,ciprofloxacin hydrochloride,500 mg,normal,10,20.0,2.0
+840,Citicoline Tablets IP 500mg,citicoline,500 mg,normal,10,221.1,22.11
+740,Clarithromycin Tablets IP 250 mg,clarithromycin,250 mg,normal,10,82.0,8.2
+380,Clarithromycin Tablets IP 500 mg,clarithromycin,500 mg,normal,4,72.0,18.0
+1110,Clobazam Tablet IP 5mg,clobazam,5 mg,normal,10,15.0,1.5
+1574,Clobazam Tablets IP 10 mg,clobazam,10 mg,normal,15,32.0,2.1333333333333333
+337,Clomifene Citrate Tablets IP 50 mg,clomifene citrate,50 mg,normal,10,22.0,2.2
+1123,Clomipramine Hydrochloride Sustained release Tablets 75mg,clomipramine hydrochloride,75 mg,slow,10,55.0,5.5
+1932,Clomipramine Hydrochloride Tablets 10mg,clomipramine hydrochloride,10 mg,normal,10,12.0,1.2
+1933,Clomipramine Hydrochloride Tablets 25mg,clomipramine hydrochloride,25 mg,normal,10,20.0,2.0
+1934,Clomipramine Hydrochloride Tablets 50mg,clomipramine hydrochloride,50 mg,normal,10,35.0,3.5
+1931,Clonazepam Mouth Dissolving Tablets 0.25 mg,clonazepam,0.25 mg,mouth_dissolving,10,10.0,1.0
+319,Clonazepam Tablets IP 0.5 mg,clonazepam,0.5 mg,normal,10,5.5,0.55
+844,Clonazepam Tablets IP 1mg,clonazepam,1 mg,normal,10,8.8,0.8800000000000001
+268,Clonidine Tablets IP 100 mcg,clonidine,100 mcg,normal,10,11.0,1.1
+269,Clopidogrel Tablets IP 75mg,clopidogrel,75 mg,normal,10,18.7,1.8699999999999999
+689,Clotrimazole Vaginal Tablets IP 100mg,clotrimazole vaginal,100 mg,normal,10,15.0,1.5
+1937,Clozapine Tablets IP 100 mg,clozapine,100 mg,normal,10,40.0,4.0
+1935,Clozapine Tablets IP 25 mg,clozapine,25 mg,normal,10,15.0,1.5
+1936,Clozapine Tablets IP 50 mg,clozapine,50 mg,normal,10,25.0,2.5
+583,Cyproheptadine Tablets IP 4 mg,cyproheptadine,4 mg,normal,10,4.0,0.4
+2014,Daclatasvir Tablets 60 mg,daclatasvir,60 mg,normal,28,930.0,33.214285714285715
+1592,Dapagliflozin Tablets 10 mg,dapagliflozin,10 mg,normal,10,32.0,3.2
+2101,Dapagliflozin Tablets 5mg,dapagliflozin,5 mg,normal,10,25.0,2.5
+502,Deflazacort Tablets 6 mg,deflazacort,6 mg,normal,6,14.3,2.3833333333333333
+2102,Desloratadine Tablets 5mg,desloratadine,5 mg,normal,10,15.0,1.5
+333,Dexamethasone Tablets IP 0.5 mg,dexamethasone,0.5 mg,normal,10,2.0,0.2
+1939,Diazepam Tablets IP 10 mg,diazepam,10 mg,normal,10,20.0,2.0
+1938,Diazepam Tablets IP 2 mg,diazepam,2 mg,normal,10,7.0,0.7
+320,Diazepam Tablets IP 5 mg,diazepam,5 mg,normal,10,6.0,0.6
+11,Diclofenac Gastro- Resistant Tablets IP 50 mg,diclofenac,50 mg,gastro_resistant,10,5.5,0.55
+1597,Diclofenac Prolonged release Tablets IP 75 mg,diclofenac,75 mg,slow,10,10.0,1.0
+9,Diclofenac Sodium Prolonged Release Tablets IP 100 mg,diclofenac sodium,100 mg,slow,10,12.1,1.21
+183,Dicyclomine Tablets IP 10mg,dicyclomine,10 mg,normal,10,1.0,0.1
+1154,Diethylcarbamazine Citrate Tablets IP 100mg,diethylcarbamazine citrate,100 mg,normal,30,17.0,0.5666666666666667
+386,Diethylcarbamazine Tablets IP 50 mg,diethylcarbamazine,50 mg,normal,30,9.0,0.3
+428,Digoxin Tablets IP 0.25 mg,digoxin,0.25 mg,normal,10,9.0,0.9
+425,Diltiazem Sustained Release Tablets 90 mg,diltiazem,90 mg,slow,10,36.3,3.63
+271,Diltiazem Tablets IP 30 mg,diltiazem,30 mg,normal,10,12.1,1.21
+272,Diltiazem Tablets IP 60 mg,diltiazem,60 mg,normal,10,17.0,1.7
+601,Disulfiram Tablets IP 500 mg,disulfiram,500 mg,normal,4,7.0,1.75
+2049,Divalproex Prolonged release Tablets IP 500mg,divalproex,500 mg,slow,10,65.0,6.5
+2104,Divalproex Sodium Extended Release Tablets IP 250 mg,divalproex sodium,250 mg,slow,10,25.0,2.5
+1602,Divalproex Tablets IP 500 mg,divalproex,500 mg,normal,10,35.0,3.5
+186,Domperidone Tablets IP 10 mg,domperidone,10 mg,normal,10,4.4,0.44000000000000006
+875,Donepezil Hydrochloride Tablets IP 10mg,donepezil hydrochloride,10 mg,normal,10,25.0,2.5
+1298,Donepezil Tablets IP 5 mg,donepezil,5 mg,normal,10,20.0,2.0
+2105,Dosulepin (Dothiepin) Tablets IP 50mg,dosulepin (dothiepin),50 mg,normal,10,30.0,3.0
+1605,Dosulepin (or Dothiepin) Tablets 25 mg,dosulepin (or dothiepin),25 mg,normal,10,16.0,1.6
+1606,Dosulepine (or Dothiepin) Tablets IP 75mg,dosulepine (or dothiepin),75 mg,normal,10,72.0,7.2
+555,Doxofylline Tablets IP 400 mg,doxofylline,400 mg,normal,10,17.0,1.7
+879,Drotaverine Hydrochloride Tablets IP 40mg,drotaverine hydrochloride,40 mg,normal,10,8.0,0.8
+1607,Drotaverine Hydrochloride Tablets IP 80 mg,drotaverine hydrochloride,80 mg,normal,15,20.0,1.3333333333333333
+1943,Duloxetine Gastro Resistant Tablets IP 30mg,duloxetine,30 mg,gastro_resistant,10,30.0,3.0
+1302,Duloxetine Gastro- resistant Tablets IP 20 mg,duloxetine,20 mg,gastro_resistant,10,27.0,2.7
+881,Ebastine Tablets IP 10mg,ebastine,10 mg,normal,10,20.0,2.0
+882,Efavirenz Tablets IP 600mg,efavirenz,600 mg,normal,30,510.0,17.0
+2163,Enalapril Maleate Tablets IP 2.5mg,enalapril maleate,2.5 mg,normal,10,7.0,0.7
+275,Enalapril Tablets IP 5 mg,enalapril,5 mg,normal,10,5.5,0.55
+1612,Entecavir Tablets IP 0.5 mg,entecavir,0.5 mg,normal,10,100.0,10.0
+1613,Eplerenone Tablets IP 25 mg,eplerenone,25 mg,normal,10,130.0,13.0
+1213,Erlotinib Tablets IP 150 mg,erlotinib,150 mg,normal,10,700.0,70.0
+93,Erythromycin Stearate Tablets IP 250mg,erythromycin stearate,250 mg,normal,10,19.0,1.9
+321,Escitalopram Tablets IP 10 mg,escitalopram,10 mg,normal,10,10.0,1.0
+322,Escitalopram Tablets IP 20 mg,escitalopram,20 mg,normal,10,20.0,2.0
+1944,Escitalopram Tablets IP 5 mg,escitalopram,5 mg,normal,10,15.0,1.5
+2037,Esomeprazole Gastro- Resistance Tablets IP 20mg,esomeprazole,20 mg,gastro_resistant,10,10.0,1.0
+484,Esomeprazole Tablets IP 40 mg,esomeprazole,40 mg,normal,10,20.9,2.09
+2147,Estradiol Tablets 2mg,estradiol,2 mg,normal,28,110.0,3.9285714285714284
+632,Etamsylate Tablets 250 mg,etamsylate,250 mg,normal,10,9.0,0.9
+631,Etamsylate Tablets 500 mg,etamsylate,500 mg,normal,10,13.0,1.3
+1945,Etizolam Tablets IP 0.25mg,etizolam,0.25 mg,normal,10,7.0,0.7
+764,Etizolam Tablets IP 0.5mg,etizolam,0.5 mg,normal,10,9.9,0.99
+717,Etodolac Tablets IP 300mg,etodolac,300 mg,normal,10,34.0,3.4
+12,Etoricoxib Tablets IP 120 mg,etoricoxib,120 mg,normal,10,38.0,3.8
+13,Etoricoxib Tablets IP 90 mg,etoricoxib,90 mg,normal,10,31.0,3.1
+191,Famotidine Tablets IP 20 mg,famotidine,20 mg,normal,14,5.0,0.35714285714285715
+192,Famotidine Tablets IP 40 mg,famotidine,40 mg,normal,14,4.0,0.2857142857142857
+1310,Faropenem Tablets 200mg,faropenem,200 mg,normal,6,300.0,50.0
+888,Febuxostat Tablets 40mg,febuxostat,40 mg,normal,10,20.0,2.0
+889,Febuxostat Tablets 80mg,febuxostat,80 mg,normal,10,34.0,3.4
+442,Fenofibrate Tablets IP 160 mg,fenofibrate,160 mg,normal,10,29.7,2.9699999999999998
+1311,Fenofibrate Tablets IP 145 mg,fenofibrate,145 mg,normal,10,22.0,2.2
+246,Fexofenadine Tablets IP 120 mg,fexofenadine,120 mg,normal,10,24.0,2.4
+247,Fexofenadine Tablets IP 180 mg,fexofenadine,180 mg,normal,10,37.4,3.7399999999999998
+1861,Finasteride Tablets IP 1mg,finasteride,1 mg,normal,10,15.0,1.5
+680,Finasteride Tablets IP 5mg,finasteride,5 mg,normal,10,44.0,4.4
+1312,Flavoxate Tablets IP 200 mg,flavoxate,200 mg,normal,15,60.0,4.0
+1246,Fluconazole Tablets IP 150 mg,fluconazole,150 mg,normal,1,5.5,5.5
+323,Flunarizine Tablets IP 10 mg,flunarizine,10 mg,normal,10,8.0,0.8
+324,Flunarizine Tablets IP 5 mg,flunarizine,5 mg,normal,10,7.0,0.7
+677,Flupentixol Tablets 0.5 mg,flupentixol,0.5 mg,normal,10,11.0,1.1
+1124,Fluvoxamine Maleate Tablets IP 100mg,fluvoxamine maleate,100 mg,normal,10,74.0,7.4
+224,Folic Acid Tablets IP 5 mg,folic acid,5 mg,normal,15,4.4,0.29333333333333333
+279,Frusemide Tablets IP 40 mg,frusemide,40 mg,normal,10,5.0,0.5
+193,Furazolidone Tablets IP 100 mg,furazolidone,100 mg,normal,10,1.0,0.1
+1319,Gabapentin Tablets IP 100 mg,gabapentin,100 mg,normal,10,15.4,1.54
+1214,Gefitinib Tablets IP 250 mg,gefitinib,250 mg,normal,10,440.0,44.0
+133,Glibenclamide Tablets IP 2.5 mg,glibenclamide,2.5 mg,normal,10,3.0,0.3
+134,Glibenclamide Tablets IP 5 mg,glibenclamide,5 mg,normal,10,5.5,0.55
+368,Gliclazide Extended release Tablets 60 mg,gliclazide,60 mg,slow,10,44.0,4.4
+135,Gliclazide Tablets IP 40 mg,gliclazide,40 mg,normal,10,15.4,1.54
+136,Gliclazide Tablets IP 80 mg,gliclazide,80 mg,normal,10,24.0,2.4
+747,Glimepiride Tablets IP 3mg,glimepiride,3 mg,normal,10,6.6,0.6599999999999999
+137,Glimepiride Tablets IP 1mg,glimepiride,1 mg,normal,10,4.4,0.44000000000000006
+138,Glimepiride Tablets IP 2mg,glimepiride,2 mg,normal,10,5.5,0.55
+748,Glimepiride Tablets IP 4mg,glimepiride,4 mg,normal,10,8.0,0.8
+141,Glipizide Tablet IP 5 mg,glipizide,5 mg,normal,10,5.0,0.5
+906,Glyceryl Trinitrate Controlled Release Tablets 2.6mg (Nitroglycerin Controlled Release Tablets),glyceryl trinitrate (nitroglycerin ),2.6 mg,slow,30,74.0,2.466666666666667
+392,Griseofulvin Tablets IP 250 mg,griseofulvin,250 mg,normal,10,16.0,1.6
+912,Hydrochlorothiazide Tablets IP 12.5mg,hydrochlorothiazide,12.5 mg,normal,10,6.0,0.6
+1476,Hydroxychloroquine Tablet IP 400 mg,hydroxychloroquine,400 mg,normal,10,82.0,8.2
+509,Hydroxychloroquine Tablets IP 200 mg,hydroxychloroquine,200 mg,normal,10,36.0,3.6
+1847,Hydroxychloroquine Tablets IP 200mg,hydroxychloroquine,200 mg,normal,10,55.93,5.593
+915,Hydroxyzine Hydrochloride Tablets IP 10mg,hydroxyzine hydrochloride,10 mg,normal,10,7.7,0.77
+1662,Hydroxyzine Tablets IP 25mg,hydroxyzine,25 mg,normal,15,12.0,0.8
+194,Hyoscine Butylbromide Tablets IP 10 mg,hyoscine butylbromide,10 mg,normal,10,16.0,1.6
+15,Ibuprofen Tablets IP 200 mg,ibuprofen,200 mg,normal,10,3.0,0.3
+16,Ibuprofen Tablets IP 400 mg,ibuprofen,400 mg,normal,15,8.0,0.5333333333333333
+2174,Ilaprazole Tablets 10mg,ilaprazole,10 mg,normal,10,25.0,2.5
+1434,Imatinib mesylate FC Tablets IP 400mg,imatinib mesylate,400 mg,normal,10,350.0,35.0
+916,Imatinib Mesylate Tablets IP 400mg,imatinib mesylate,400 mg,normal,10,225.0,22.5
+917,Imipramine Hydrochloride Tablets IP 25mg,imipramine hydrochloride,25 mg,normal,10,5.0,0.5
+438,Indapamide Tablets IP 1.5 mg,indapamide,1.5 mg,normal,10,26.0,2.6
+283,Isosorbide Dinitrate Tablets IP 10mg,isosorbide dinitrate,10 mg,normal,50,21.0,0.42
+443,Isosorbide Dinitrate Tablets IP 5 mg,isosorbide dinitrate,5 mg,normal,50,20.0,0.4
+433,Isosorbide Mononitrate Sustained Release Tablets 30 mg,isosorbide mononitrate,30 mg,slow,30,70.0,2.3333333333333335
+923,Isosorbidemononitrat e Tablets IP 20mg,isosorbidemononitrat e,20 mg,normal,10,8.0,0.8
+924,Isoxsuprine Hydrochloride Tablets IP 10mg,isoxsuprine hydrochloride,10 mg,normal,50,45.0,0.9
+491,Itopride Tablets IP 50 mg,itopride,50 mg,normal,10,36.0,3.6
+1671,Ivabradine Tablets 5mg,ivabradine,5 mg,normal,15,90.0,6.0
+407,Ivermectin Dispersible Tablets 12 mg,ivermectin,12 mg,dispersible,10,23.1,2.31
+400,Ketoconazole Tablets IP 200 mg,ketoconazole,200 mg,normal,10,28.0,2.8
+2061,Ketorolac Tromethamine Dispersible Tablet 10 mg,ketorolac tromethamine,10 mg,dispersible,10,10.0,1.0
+519,Ketorolac Tromethamine Tablets IP 10mg,ketorolac tromethamine,10 mg,normal,10,10.0,1.0
+766,L-Methylfolate calcium 7.5mg Tablet,l-methylfolate calcium,7.5 mg,normal,10,59.0,5.9
+450,Labetalol Tablets IP 100 mg,labetalol,100 mg,normal,10,45.0,4.5
+2113,Lacosamide Tablets 100mg,lacosamide,100 mg,normal,10,56.0,5.6
+1448,Lamotrigine Dispersible Tablets IP 100mg,lamotrigine,100 mg,dispersible,10,40.0,4.0
+1946,Lamotrigine Dispersible Tablets IP 25mg,lamotrigine,25 mg,dispersible,10,15.0,1.5
+1947,Lamotrigine Dispersible Tablets IP 50mg,lamotrigine,50 mg,dispersible,10,20.0,2.0
+931,Lamotrigine Tablets 100mg,lamotrigine,100 mg,normal,10,44.0,4.4
+933,Leflunomide Tablets IP 20mg,leflunomide,20 mg,normal,10,74.0,7.4
+935,Letrozole Tablets IP 2.5mg,letrozole,2.5 mg,normal,10,34.0,3.4
+1680,Levetiracetam Tablets IP 1000 mg,levetiracetam,1000 mg,normal,10,120.0,12.0
+1681,Levetiracetam Tablets IP 250 mg,levetiracetam,250 mg,normal,10,30.0,3.0
+508,Levetiracetam Tablets IP 500 mg,levetiracetam,500 mg,normal,10,68.2,6.82
+1682,Levetiracetam Tablets IP 750 mg,levetiracetam,750 mg,normal,10,90.0,9.0
+1335,Levo-Thyroxine (Synthetic) Tablet 100 mcg,levo-thyroxine (synthetic),100 mcg,normal,10,6.0,0.6
+500,Levo-Thyroxine Sodium Tablets IP 100 mcg,levo-thyroxine sodium,100 mcg,normal,100,64.0,0.64
+506,Levo-Thyroxine Tablets IP 50 mcg,levo-thyroxine,50 mcg,normal,100,45.0,0.45
+939,Levocarnitine Tablets IP 500mg,levocarnitine,500 mg,normal,10,56.0,5.6
+1683,Levocetirizine Dihydrochloride Tablets IP 10mg,levocetirizine dihydrochloride,10 mg,normal,15,14.0,0.9333333333333333
+248,Levocetrizine Tablets IP 5 mg,levocetrizine,5 mg,normal,10,7.7,0.77
+95,Levofloxacin Tablets IP 250mg,levofloxacin,250 mg,normal,10,18.0,1.8
+96,Levofloxacin Tablets IP 500mg,levofloxacin,500 mg,normal,10,33.0,3.3
+2044,Levonorgestrel Tablet IP 1.5 mg,levonorgestrel,1.5 mg,normal,1,20.0,20.0
+945,Levosulpiride Tablets 25mg,levosulpiride,25 mg,normal,10,11.0,1.1
+1948,Levosulpiride Tablets 50 mg,levosulpiride,50 mg,normal,10,22.0,2.2
+1949,Levosulpiride Tablets 75 mg,levosulpiride,75 mg,normal,10,33.0,3.3
+1696,Linagliptin Tablets 5mg,linagliptin,5 mg,normal,10,45.0,4.5
+382,Linezolid Tablets IP 600 mg,linezolid,600 mg,normal,10,165.0,16.5
+1149,Lisinopril Tablets IP 10mg,lisinopril,10 mg,normal,15,23.0,1.5333333333333334
+286,Lisinopril Tablets IP 5mg,lisinopril,5 mg,normal,10,10.0,1.0
+947,Lithium Carbonate Prolonged Release Tablets IP 450mg,lithium carbonate,450 mg,slow,10,20.0,2.0
+562,Loratadine Tablets IP 10mg,loratadine,10 mg,normal,10,10.0,1.0
+948,Lorazepam Tablets IP 1mg,lorazepam,1 mg,normal,10,11.0,1.1
+949,Lorazepam Tablets IP 2mg,lorazepam,2 mg,normal,10,12.0,1.2
+288,Losartan Tablets IP 25mg,losartan,25 mg,normal,10,7.7,0.77
+289,Losartan Tablets IP 50mg,losartan,50 mg,normal,10,12.1,1.21
+1341,Mebendazole Tablets IP 100 mg,mebendazole,100 mg,normal,6,9.0,1.5
+1342,Mebeverine Hydrochloride Tablets IP 200mg,mebeverine hydrochloride,200 mg,normal,10,56.0,5.6
+954,Medroxyprogesterone Acetate Tablets IP 10mg,medroxyprogesterone acetate,10 mg,normal,10,26.0,2.6
+1166,Mefenamic Acid Tablets 250 mg,mefenamic acid,250 mg,normal,10,10.0,1.0
+1167,Mefenamic Acid Tablets 500 mg,mefenamic acid,500 mg,normal,10,17.0,1.7
+956,Mefloquine Hydrochloride Tablets IP 250mg,mefloquine hydrochloride,250 mg,normal,4,114.0,28.5
+736,Megestrol Acetate Tablets IP 40mg,megestrol acetate,40 mg,normal,10,140.0,14.0
+957,Memantine Hydrochloride Tablets IP 10mg,memantine hydrochloride,10 mg,normal,10,25.0,2.5
+1485,Mesalazine Prolonged release Tablets IP 1200 mg,mesalazine,1200 mg,slow,10,138.0,13.8
+372,Metformin Hydrochloride Prolonged release Tablets IP 500 mg,metformin hydrochloride,500 mg,slow,10,11.0,1.1
+144,Metformin Hydrochloride Sustained Release Tablets IP 1000 mg,metformin hydrochloride,1000 mg,slow,10,13.2,1.3199999999999998
+145,Metformin Hydrochloride Tablets IP 500mg,metformin hydrochloride,500 mg,normal,10,6.6,0.6599999999999999
+960,Metformin Sustained Release Tablets IP 850mg,metformin,850 mg,slow,10,19.8,1.98
+2114,Methotrexate Tablets IP 10mg,methotrexate,10 mg,normal,10,30.0,3.0
+2048,Methotrexate Tablets IP 2.5mg,methotrexate,2.5 mg,normal,10,15.0,1.5
+2115,Methotrexate Tablets IP 5mg,methotrexate,5 mg,normal,10,20.0,2.0
+413,Methotrexate Tablets IP 7.5 mg,methotrexate,7.5 mg,normal,10,25.0,2.5
+326,Methyl Ergometrine Tablets IP 0.125 mg,methyl ergometrine,0.125 mg,normal,10,10.0,1.0
+1961,Methylcobalamin Tablet 1500mcg,methylcobalamin,1500 mcg,normal,10,25.0,2.5
+1962,Methylcobalamin Tablet 500mcg,methylcobalamin,500 mcg,normal,10,15.0,1.5
+1237,Methyldopa Tablets IP 500 mg,methyldopa,500 mg,normal,10,50.0,5.0
+2116,Methylprednisolone Tablets IP 16mg,methylprednisolone,16 mg,normal,10,40.0,4.0
+1348,Methylprednisolone Tablets IP 4mg,methylprednisolone,4 mg,normal,10,16.5,1.65
+199,Metoclopramide Tablets IP 10 mg,metoclopramide,10 mg,normal,10,8.0,0.8
+291,Metoprolol Extended release Tablets IP 50mg,metoprolol,50 mg,slow,10,9.9,0.99
+2118,Metoprolol Succinate Extended Release Tablets IP 12.5mg,metoprolol succinate,12.5 mg,slow,10,10.0,1.0
+1708,Metoprolol Succinate Prolonged release tablets IP 25mg,metoprolol succinate,25 mg,slow,15,16.5,1.1
+290,Metoprolol Tablets IP 25 mg,metoprolol,25 mg,normal,10,6.6,0.6599999999999999
+201,Metronidazole Tablets IP 200mg,metronidazole,200 mg,normal,10,4.0,0.4
+202,Metronidazole Tablets IP 400mg,metronidazole,400 mg,normal,10,7.0,0.7
+360,Mifepristone Tablets IP 200 mg,mifepristone,200 mg,normal,1,67.0,67.0
+1862,Mirabegron Extended-release Tablets 25 mg,mirabegron,25 mg,slow,10,100.0,10.0
+1863,Mirabegron Extended-release Tablets 50 mg,mirabegron,50 mg,slow,10,145.0,14.5
+968,Mirtazapine Tablets IP 15mg,mirtazapine,15 mg,normal,10,30.0,3.0
+1950,Mirtazapine Tablets IP 30 mg,mirtazapine,30 mg,normal,10,45.0,4.5
+1353,Mirtazapine Tablets IP 7.5mg,mirtazapine,7.5 mg,normal,10,13.0,1.3
+203,Misoprostol Tablets IP 200 mcg,misoprostol,200 mcg,normal,4,20.0,5.0
+1354,Modafinil Tablets IP 200mg,modafinil,200 mg,normal,10,84.0,8.4
+251,Montelukast Sodium Tablets IP 10mg,montelukast sodium,10 mg,normal,10,19.8,1.98
+250,Montelukast Sodium Tablets IP 5mg,montelukast sodium,5 mg,normal,10,15.0,1.5
+391,Moxifloxacin Tablets 400 mg,moxifloxacin,400 mg,normal,5,66.0,13.2
+2185,Moxonidine Tablets 0.2mg,moxonidine,0.2 mg,normal,10,36.0,3.6
+447,Moxonidine Tablets 0.3 mg,moxonidine,0.3 mg,normal,10,47.0,4.7
+972,Mycophenolate Mofetil Tablets IP 500mg,mycophenolate mofetil,500 mg,normal,10,180.0,18.0
+2122,Mycophenolate Sodium Gastro- resistant Tablets 360mg,mycophenolate sodium,360 mg,gastro_resistant,10,145.0,14.5
+679,Nalidixic Acid Tablets IP 500 mg,nalidixic acid,500 mg,normal,10,17.0,1.7
+1359,Naproxen Tablets IP 250 mg,naproxen,250 mg,normal,15,23.0,1.5333333333333334
+523,Naproxen Tablets IP 500 mg,naproxen,500 mg,normal,15,48.0,3.2
+976,Nebivolol Tablets IP 2.5mg,nebivolol,2.5 mg,normal,10,28.6,2.8600000000000003
+421,Nebivolol Tablets IP 5 mg,nebivolol,5 mg,normal,10,44.0,4.4
+1718,Nicorandil Tablet IP 10mg,nicorandil,10 mg,normal,10,50.0,5.0
+1719,Nicorandil Tablet IP 5mg,nicorandil,5 mg,normal,10,40.0,4.0
+1720,Nicoumalone/Acenoc oumarol Tablets IP 1 mg,nicoumalone/acenoc oumarol,1 mg,normal,10,40.0,4.0
+1721,Nicoumalone/Acenoc oumarol Tablets IP 3 mg,nicoumalone/acenoc oumarol,3 mg,normal,10,65.0,6.5
+1722,Nicoumalone/Acenoc oumarol Tablets IP 4 mg,nicoumalone/acenoc oumarol,4 mg,normal,30,50.0,1.6666666666666667
+437,Nifedipine Prolonged release Tablets IP 20mg,nifedipine,20 mg,slow,10,9.0,0.9
+1723,Nifedipine Sustained Release Tablets IP 10mg,nifedipine,10 mg,slow,15,12.0,0.8
+20,Nimesulide Tablets 100 mg,nimesulide,100 mg,normal,10,6.6,0.6599999999999999
+986,Nitrazepam Tablets I.P 10mg,nitrazepam,10 mg,normal,10,9.0,0.9
+987,Nitrofurantoin Tablets I.P 100mg,nitrofurantoin,100 mg,normal,10,17.6,1.7600000000000002
+2124,Nitroglycerin Controlled Release Tablets 6.4 mg,nitroglycerin,6.4 mg,slow,30,55.0,1.8333333333333333
+499,Norethisterone Tablets IP 5 mg,norethisterone,5 mg,normal,10,14.0,1.4
+99,Norfloxacin Tablets IP 400 mg,norfloxacin,400 mg,normal,10,21.0,2.1
+2125,Nortriptyline Tablets IP 10mg,nortriptyline,10 mg,normal,10,10.0,1.0
+762,Nortriptyline Tablets IP 25mg,nortriptyline,25 mg,normal,10,16.0,1.6
+101,Ofloxacin Tablets IP 200mg,ofloxacin,200 mg,normal,10,14.0,1.4
+102,Ofloxacin Tablets IP 400mg,ofloxacin,400 mg,normal,10,35.0,3.5
+990,Olanzapine Tablets IP 10mg,olanzapine,10 mg,normal,10,8.8,0.8800000000000001
+991,Olanzapine Tablets IP 5mg,olanzapine,5 mg,normal,10,6.6,0.6599999999999999
+992,Olmesartan Medoxomil Tablets IP 20mg,olmesartan medoxomil,20 mg,normal,10,17.0,1.7
+432,Olmesartan Medoxomil Tablets IP 40 mg,olmesartan medoxomil,40 mg,normal,10,36.3,3.63
+2126,Ondansetron Orally disintegrating Tablets IP 8mg,ondansetron,8 mg,mouth_dissolving,10,11.0,1.1
+209,Ondansetron Tablets IP 4 mg,ondansetron,4 mg,normal,10,6.6,0.6599999999999999
+210,Ornidazole Tablets IP 500mg,ornidazole,500 mg,normal,10,25.0,2.5
+2127,Oxcarbazepine Tablets IP 150mg,oxcarbazepine,150 mg,normal,10,35.0,3.5
+996,Oxcarbazepine Tablets IP 300mg,oxcarbazepine,300 mg,normal,10,40.0,4.0
+2187,Oxcarbazepine Tablets IP 600 mg,oxcarbazepine,600 mg,normal,10,112.0,11.2
+212,Pantoprazole Gastro Resistant Tablets IP 40 mg,pantoprazole,40 mg,gastro_resistant,10,12.1,1.21
+2038,Pantoprazole Gastro- Resistance Tablets IP 20mg,pantoprazole,20 mg,gastro_resistant,10,7.0,0.7
+2060,Paracetamol Tablets IP 1000 Mg,paracetamol,1000 mg,normal,10,16.0,1.6
+23,Paracetamol Tablets IP 500 mg,paracetamol,500 mg,normal,10,7.0,0.7
+511,Paracetamol Tablets IP 650 mg,paracetamol,650 mg,normal,15,15.0,1.0
+2188,Paroxetin Prolonged- release Tablets IP 25mg,paroxetin,25 mg,slow,10,40.0,4.0
+999,Paroxetine Prolonged Release Tablets IP 37.5mg,paroxetine,37.5 mg,slow,10,64.0,6.4
+2189,Paroxetine Prolonged- release Tablets IP 12.5mg,paroxetine,12.5 mg,slow,10,25.0,2.5
+2210,Perindopril Erbumine 8mg Tablets,perindopril erbumine,8 mg,normal,10,80.0,8.0
+253,Pheniramine Maleate Tablets IP 25 mg,pheniramine maleate,25 mg,normal,15,5.0,0.3333333333333333
+1005,Phenobarbitone Tablets IP 30mg,phenobarbitone,30 mg,normal,30,17.0,0.5666666666666667
+1375,Phenobarbitone Tablets IP 60 mg,phenobarbitone,60 mg,normal,30,28.0,0.9333333333333333
+327,Phenytoin Tablets IP 100 mg,phenytoin,100 mg,normal,100,55.0,0.55
+146,Pioglitazone 15 mg Tablets IP,pioglitazone,15 mg,normal,10,8.0,0.8
+1009,Pioglitazone Tablets IP 15 mg,pioglitazone,15 mg,normal,10,8.8,0.8800000000000001
+147,Pioglitazone Tablets IP 30mg,pioglitazone,30 mg,normal,10,13.2,1.3199999999999998
+1760,Piracetam Tablet 800 mg,piracetam,800 mg,normal,10,34.0,3.4
+1012,Piracetam Tablets 400mg,piracetam,400 mg,normal,10,18.7,1.8699999999999999
+1761,Pirfenidone Tablets IP 200mg,pirfenidone,200 mg,normal,10,70.0,7.0
+707,Piroxicam Dispersible Tablets 10 mg,piroxicam,10 mg,dispersible,10,10.0,1.0
+708,Piroxicam Dispersible Tablets 20 mg,piroxicam,20 mg,dispersible,10,21.0,2.1
+1382,Prasugrel Tablets IP 10 mg,prasugrel,10 mg,normal,10,66.0,6.6
+1763,Prazosin Extended Release Tablets 5mg,prazosin,5 mg,slow,10,28.0,2.8
+1238,Prazosin Hydrochloride Sustained Release Tablets 2.5 mg,prazosin hydrochloride,2.5 mg,slow,30,60.0,2.0
+416,Prazosin Tablets IP 5 mg,prazosin,5 mg,normal,15,30.8,2.0533333333333332
+330,Prednisolone Tablets IP 10 mg,prednisolone,10 mg,normal,10,9.0,0.9
+329,Prednisolone Tablets IP 5 mg,prednisolone,5 mg,normal,15,8.0,0.5333333333333333
+599,Pregabalin Tablets 75 mg,pregabalin,75 mg,normal,10,24.2,2.42
+1022,Prochlorperazine Maleate Tablets I.P 5mg,prochlorperazine maleate,5 mg,normal,10,20.0,2.0
+328,Prochlorperazine Tablets IP 5 mg,prochlorperazine,5 mg,normal,10,6.0,0.6
+733,Progesterone Sustained Release Tablets 200 mg,progesterone,200 mg,slow,10,163.0,16.3
+485,Promethazine Tablets IP 25 mg,promethazine,25 mg,normal,10,7.0,0.7
+1026,Propranolol Tablets IP 10mg,propranolol,10 mg,normal,10,5.5,0.55
+434,Propranolol Tablets IP 40 mg,propranolol,40 mg,normal,10,6.6,0.6599999999999999
+1769,Prucalopride Tablet 2 mg,prucalopride,2 mg,normal,10,120.0,12.0
+1770,Prucalopride Tablets 1mg,prucalopride,1 mg,normal,10,90.0,9.0
+2144,Pyridostigmine Bromide Tablets IP 60mg,pyridostigmine bromide,60 mg,normal,10,72.0,7.2
+1452,Pyridoxine Hydrochloride Sustained release tablets 100mg,pyridoxine hydrochloride,100 mg,slow,10,35.0,3.5
+597,Pyridoxine Tablets IP 50 mg,pyridoxine,50 mg,normal,10,9.0,0.9
+1031,Quetiapine Fumarate Tablets IP 200mg,quetiapine fumarate,200 mg,normal,10,65.0,6.5
+1032,Quetiapine Tablets IP 100mg,quetiapine,100 mg,normal,10,36.3,3.63
+1384,Quetiapine Tablets IP 25 mg,quetiapine,25 mg,normal,10,11.0,1.1
+375,Quinine Sulphate Tablets IP 300 mg,quinine sulphate,300 mg,normal,10,31.0,3.1
+215,Rabeprazole Gastro Resistant Tablets IP 20 mg,rabeprazole,20 mg,gastro_resistant,10,8.8,0.8800000000000001
+2192,Ramipril Tablets IP 10mg,ramipril,10 mg,normal,10,20.0,2.0
+293,Ramipril Tablets IP 2.5 mg,ramipril,2.5 mg,normal,10,7.7,0.77
+294,Ramipril Tablets IP 5 mg,ramipril,5 mg,normal,10,10.0,1.0
+217,Ranitidine Tablets IP 150 mg,ranitidine,150 mg,normal,10,6.0,0.6
+218,Ranitidine Tablets IP 300 mg,ranitidine,300 mg,normal,10,13.0,1.3
+2004,Ranolazine Extended Release Tablets 1000mg,ranolazine,1000 mg,slow,10,75.0,7.5
+1778,Ranolazine Extended Release Tablets 500mg,ranolazine,500 mg,slow,10,55.0,5.5
+1966,Repaglinide Tablet IP 0.5mg,repaglinide,0.5 mg,normal,10,15.0,1.5
+1967,Repaglinide Tablet IP 1mg,repaglinide,1 mg,normal,10,25.0,2.5
+1968,Repaglinide Tablet IP 2mg,repaglinide,2 mg,normal,10,35.0,3.5
+1951,Rifaximin Tablets 200 mg,rifaximin,200 mg,normal,10,70.0,7.0
+481,Rifaximin Tablets 400 mg,rifaximin,400 mg,normal,10,200.0,20.0
+1952,Rifaximin Tablets 550 mg,rifaximin,550 mg,normal,10,170.0,17.0
+1957,Risperidone Tablets 1 mg,risperidone,1 mg,normal,10,8.0,0.8
+1958,Risperidone Tablets 2 mg,risperidone,2 mg,normal,10,10.0,1.0
+1042,Risperidone Tablets IP 4mg,risperidone,4 mg,normal,10,9.0,0.9
+1780,Rivaroxaban Tablets 10mg,rivaroxaban,10 mg,normal,30,210.0,7.0
+1781,Rivaroxaban Tablets 20mg,rivaroxaban,20 mg,normal,14,150.0,10.714285714285714
+2198,Ropinirole Tablets IP 0.5mg,ropinirole,0.5 mg,normal,10,15.0,1.5
+2022,Ropinirole Tablets IP 1 mg,ropinirole,1 mg,normal,10,20.0,2.0
+2023,Ropinirole Tablets IP 2 mg,ropinirole,2 mg,normal,10,30.0,3.0
+759,Rosuvastatin Tablets IP 10mg,rosuvastatin,10 mg,normal,15,18.7,1.2466666666666666
+418,Rosuvastatin Tablets IP 20 mg,rosuvastatin,20 mg,normal,10,28.6,2.8600000000000003
+1784,Rosuvastatin Tablets IP 40mg,rosuvastatin,40 mg,normal,10,44.0,4.4
+1044,Rosuvastatin Tablets IP 5mg,rosuvastatin,5 mg,normal,10,13.2,1.3199999999999998
+105,Roxithromycin Tablets IP 150 mg,roxithromycin,150 mg,normal,10,28.0,2.8
+106,Roxithromycin Tablets IP 300 mg,roxithromycin,300 mg,normal,10,50.0,5.0
+1787,S (-) Amlodipine Tablets IP 5mg,s (-) amlodipine,5 mg,normal,15,10.0,0.6666666666666666
+427,S(-)Amlodipine Tablets IP 2.5 mg,s(-)amlodipine,2.5 mg,normal,10,12.1,1.21
+256,Salbutamol Tablets IP 2mg,salbutamol,2 mg,normal,10,1.0,0.1
+260,Salbutamol Tablets IP 4 mg,salbutamol,4 mg,normal,10,2.0,0.2
+1799,Saxagliptin tablets (5mg),saxagliptin,5 mg,normal,10,93.0,9.3
+25,Serratiopeptidase Tablets IP 10 mg,serratiopeptidase,10 mg,normal,10,12.1,1.21
+1050,Sertraline Tablets IP 100mg,sertraline,100 mg,normal,10,22.0,2.2
+1051,Sertraline Tablets IP 25mg,sertraline,25 mg,normal,10,15.0,1.5
+1049,Sertraline Tablets IP 50mg,sertraline,50 mg,normal,10,18.0,1.8
+2201,Sevelamer Carbonate Tablets 400mg,sevelamer carbonate,400 mg,normal,10,55.0,5.5
+1108,Sildenafil Tablets IP 100 mg,sildenafil,100 mg,normal,4,10.0,2.5
+569,Sildenafil Tablets IP 50 mg,sildenafil,50 mg,normal,4,9.9,2.475
+2009,Silymarin Tablet 140 mg,silymarin,140 mg,normal,10,30.0,3.0
+295,Simvastatin Tablets IP 10mg,simvastatin,10 mg,normal,10,11.0,1.1
+296,Simvastatin Tablets IP 20mg,simvastatin,20 mg,normal,10,16.0,1.6
+1803,Sitagliptin Phosphate Tablets IP (100mg),sitagliptin phosphate,100 mg,normal,10,100.0,10.0
+1804,Sitagliptin Phosphate Tablets IP (50mg),sitagliptin phosphate,50 mg,normal,10,60.0,6.0
+2007,Sodium Bicarbonate Tablet 1000 mg,sodium bicarbonate,1000 mg,normal,10,15.0,1.5
+2006,Sodium Bicarbonate Tablet 500 mg,sodium bicarbonate,500 mg,normal,10,10.0,1.0
+478,Sodium Picosulphate Tablets 10 mg,sodium picosulphate,10 mg,normal,10,11.0,1.1
+1059,Sodium Valproate Enteric Coated Tablets IP 200mg,sodium valproate,200 mg,gastro_resistant,10,17.0,1.7
+1060,Sodium Valproate Gastro-Resistant Tablets IP 300mg,sodium valproate,300 mg,gastro_resistant,10,22.0,2.2
+1401,Sodium Valproate Tablet 200 mg,sodium valproate,200 mg,normal,10,16.0,1.6
+1062,Sofosbuvir Tablets 400mg,sofosbuvir,400 mg,normal,28,4400.0,157.14285714285714
+1870,Solifenacin Succinate Tablets IP 10 mg,solifenacin succinate,10 mg,normal,10,80.0,8.0
+1869,Solifenacin Succinate Tablets IP 5 mg,solifenacin succinate,5 mg,normal,10,65.0,6.5
+449,Spironolactone Tablets IP 25 mg,spironolactone,25 mg,normal,15,22.0,1.4666666666666666
+492,Sulfasalazine Delayed Release Tablets 500mg,sulfasalazine,500 mg,gastro_resistant,10,25.0,2.5
+570,Tadalafil Tablets IP 20 mg,tadalafil,20 mg,normal,4,16.5,4.125
+163,Tamoxifen Citrate Tablets IP 10 mg,tamoxifen citrate,10 mg,normal,10,11.0,1.1
+164,Tamoxifen Citrate Tablets IP 20 mg,tamoxifen citrate,20 mg,normal,10,16.0,1.6
+299,Telmisartan Tablets IP 20mg,telmisartan,20 mg,normal,10,11.0,1.1
+300,Telmisartan Tablets IP 40mg,telmisartan,40 mg,normal,10,12.0,1.2
+1813,Telmisartan Tablets IP 80mg,telmisartan,80 mg,normal,10,24.2,2.42
+1075,Teneligliptin Tablets IP 20mg,teneligliptin,20 mg,normal,10,20.0,2.0
+2204,Tenofovir Alfenamide Tablets 25mg,tenofovir alfenamide,25 mg,normal,30,600.0,20.0
+1076,Tenofovir Disoproxil Fumarate Tablets IP 300 mg,tenofovir disoproxil fumarate,300 mg,normal,10,196.0,19.6
+387,Terbinafine Tablets IP 250mg,terbinafine,250 mg,normal,7,41.0,5.857142857142857
+1451,Theophylline Prolonged-release Tablets IP 400 mg,theophylline,400 mg,slow,10,30.0,3.0
+538,Theophylline Tablets 400 mg,theophylline,400 mg,normal,10,25.0,2.5
+332,Thyroxine Sodium Tablets IP 100 mcg,thyroxine sodium,100 mcg,normal,100,68.2,0.682
+1850,Thyroxine Sodium Tablets IP 12.5mcg,thyroxine sodium,12.5 mcg,normal,100,65.0,0.65
+1853,Thyroxine Sodium Tablets IP 125mcg,thyroxine sodium,125 mcg,normal,100,76.0,0.76
+1221,Thyroxine Sodium Tablets IP 50mcg,thyroxine sodium,50 mcg,normal,100,55.0,0.55
+1819,Ticagrelor Tablets IP 90 mg,ticagrelor,90 mg,normal,10,130.0,13.0
+107,Tinidazole Tablets IP 300 mg,tinidazole,300 mg,normal,10,13.0,1.3
+108,Tinidazole Tablets IP 500 mg,tinidazole,500 mg,normal,10,16.0,1.6
+1081,Tizanidine Tablets I.P 2mg,tizanidine,2 mg,normal,10,22.0,2.2
+1980,Tolperisone Tablet 150mg,tolperisone,150 mg,normal,10,30.0,3.0
+1824,Tolvaptan Tablets 15mg,tolvaptan,15 mg,normal,10,210.0,21.0
+422,Torasemide Tablets IP 10mg,torasemide,10 mg,normal,15,17.0,1.1333333333333333
+1421,Torsemide Tablet 10 mg,torsemide,10 mg,normal,15,17.0,1.1333333333333333
+2138,Torsemide Tablets IP 100mg,torsemide,100 mg,normal,10,50.0,5.0
+457,Torsemide Tablets IP 20 mg,torsemide,20 mg,normal,10,19.8,1.98
+1826,Torsemide Tablets IP 20mg,torsemide,20 mg,normal,15,30.0,2.0
+1827,Torsemide Tablets IP 40mg,torsemide,40 mg,normal,15,50.0,3.3333333333333335
+1828,Torsemide Tablets IP 5mg,torsemide,5 mg,normal,15,10.0,0.6666666666666666
+521,Tramadol Prolonged Release Tablets IP 100 mg,tramadol,100 mg,slow,10,35.0,3.5
+28,Tramadol Tablets 50mg,tramadol,50 mg,normal,10,8.0,0.8
+301,Tranexamic Acid Tablets IP 500 mg,tranexamic acid,500 mg,normal,10,74.0,7.4
+1227,Triamcinolone Tablets IP 4mg,triamcinolone,4 mg,normal,10,35.0,3.5
+1088,Trimetazidine Hydrochloride Modified Release Tablets 35 mg,trimetazidine hydrochloride,35 mg,slow,10,22.0,2.2
+2375,Triphala Tablets 500 mg,triphala,500 mg,normal,60,30.0,0.5
+2017,Ulipristal Acetate Tablets 5mg,ulipristal acetate,5 mg,normal,10,475.0,47.5
+1833,Ursodeoxycholic Acid Tablets IP 150mg,ursodeoxycholic acid,150 mg,normal,15,100.0,6.666666666666667
+466,Ursodeoxycholic Acid Tablets IP 300 mg,ursodeoxycholic acid,300 mg,normal,10,160.6,16.06
+1834,Valacyclovir Tablets 1000mg,valacyclovir,1000 mg,normal,3,110.0,36.666666666666664
+746,Valganciclovir Hydrochloride Tablets USP 450 mg,valganciclovir hydrochloride,450 mg,normal,10,1740.0,174.0
+2139,Valsartan Tablets IP 40 mg,valsartan,40 mg,normal,10,20.0,2.0
+454,Valsartan Tablets IP 80 mg,valsartan,80 mg,normal,10,36.3,3.63
+455,Verapamil Tablets IP 80 mg,verapamil,80 mg,normal,10,14.0,1.4
+1461,Vildagliptin Tablets IP 50mg,vildagliptin,50 mg,normal,15,35.0,2.3333333333333335
+1251,Vitamin B6 (Pyridoxine Hydrochloride) Tablets IP 100mg,vitamin b6 (pyridoxine hydrochloride),100 mg,normal,10,22.0,2.2
+233,Vitamin-C Chewable Tablets 100mg,vitamin-c,100 mg,chewable,10,0.9,0.09
+1849,Vitamin-C Chewable Tablets 500mg,vitamin-c,500 mg,chewable,10,15.0,1.5
+371,Voglibose Tablets IP 0.2 mg,voglibose,0.2 mg,normal,10,12.1,1.21
+367,Voglibose Tablets IP 0.3 mg,voglibose,0.3 mg,normal,10,15.4,1.54
+2034,Voriconazole Tablets IP 200mg,voriconazole,200 mg,normal,4,350.0,87.5
+2141,Warfarin Tablets IP 1mg,warfarin,1 mg,normal,10,15.0,1.5
+452,Warfarin Tablets IP 5 mg,warfarin,5 mg,normal,10,18.0,1.8
+2143,Zinc Sulphate Dispersible Tablets IP 20mg,zinc sulphate,20 mg,dispersible,10,10.0,1.0
+1105,Zolpidem Tablets IP 10mg,zolpidem,10 mg,normal,10,18.0,1.8

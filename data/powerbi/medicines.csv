@@ -1,0 +1,503 @@
+﻿drug_code,medicine,group_name,strength,release,brands,ja_price,brand_low,brand_middle,brand_high,yearly_saving,rank_no,in_top20
+1488,Acarbose Tablets IP 25 mg [1488],Anti-Diabetic,25 mg,normal,31,4.0,5.45,6.0,7.7,720.0,,No
+369,Acarbose Tablets IP 50 mg [369],Anti-Diabetic,50 mg,normal,35,6.2,7.2,9.0,11.65,1008.0,,No
+1490,Acebrophylline Sustained Release Tablets 200 mg [1490],Respiratory,200 mg,slow,85,3.0,13.24,15.5,18.0,4500.0,,No
+516,Aceclofenac Sustained Release Tablets 200mg [516],Analgesic/Antipyreti c/Anti-Inflammatory,200 mg,slow,399,2.0,4.2,4.9,5.5,1044.0,,No
+2,Aceclofenac Tablets IP 100 mg [2],Analgesic/Antipyreti c/Anti-Inflammatory,100 mg,normal,267,0.8,2.2,2.6,3.5,648.0,,No
+426,Acenocoumarol Tablets IP 2 mg [426],Cardiovascular System (CVS),2 mg,normal,11,1.2,4.3,9.5,12.3,2988.0,,No
+768,Acetazolamide Tablets IP 250mg [768],Altitude Sickness,250 mg,normal,23,1.8,3.4,3.76,4.1,706.0,,No
+539,Acetylcysteine Tablets 600 mg [539],Respiratory,600 mg,normal,49,3.2,16.5,19.6,22.5,5904.0,,No
+1496,Aciclovir Dispersible Tablets IP 400 mg [1496],Anti-Viral,400 mg,dispersible,24,6.0,12.0,12.6,15.28,2376.0,,No
+393,Aciclovir Dispersible Tablets IP 800 mg [393],Anti-Viral,800 mg,dispersible,15,8.8,21.3,23.1,30.0,5148.0,,No
+29,Aciclovir Tablets IP 400 mg [29],Anti-Viral,400 mg,normal,60,4.4,11.1,12.38,13.5,2871.0,,No
+1498,Acotiamide Tablets 100mg [1498],Gastrointestinal (GIT),100 mg,normal,24,7.3,15.93,19.0,19.9,4212.0,,No
+1898,Agomelatine Tablets 25 mg [1898],Central Nervous System (CNS),25 mg,normal,2,6.6,10.2,12.55,14.9,2142.0,,No
+1236,Albendazole Tablets IP 400mg [1236],Anthelmintic,400 mg,normal,447,3.3,8.6,10.5,12.36,2592.0,,No
+2226,Alendronate Sodium Tablets USP 70mg [2226],Osteoporosis,70 mg,normal,11,5.0,24.25,38.25,41.25,11970.0,,No
+1854,Alfuzosin Prolonged- release Tablets IP 10mg [1854],Urology,10 mg,slow,21,4.5,12.85,13.9,15.5,3384.0,,No
+336,Allopurinol Tablets IP 100 mg [336],Ortho,100 mg,normal,95,1.1,2.0,2.3,2.7,432.0,,No
+2222,Allopurinol Tablets IP 300 mg [2222],Respiratory,300 mg,normal,53,3.0,5.15,5.64,6.61,950.0,,No
+1257,Allylestrenol Tablets 5 mg [1257],Gynaecology,5 mg,normal,61,3.3,6.97,9.43,10.5,2207.0,,No
+313,Alprazolam Tablets IP 0.25 mg [313],Central Nervous System (CNS),0.25 mg,normal,270,0.44,0.9,1.04,1.2,218.0,64,No
+314,Alprazolam Tablets IP 0.5 mg [314],Central Nervous System (CNS),0.5 mg,normal,260,0.77,1.49,1.9,2.24,408.0,,No
+1502,Amiodarone Tablets IP 100 mg [1502],Cardiovascular System (CVS),100 mg,normal,15,3.1,5.63,6.26,6.86,1138.0,,No
+430,Amiodarone Tablets IP 200 mg [430],Cardiovascular System (CVS),200 mg,normal,12,5.9,11.6,12.14,12.46,2246.0,,No
+1903,Amisulpride Tablets IP 100 mg [1903],Central Nervous System (CNS),100 mg,normal,107,4.0,9.5,10.96,13.01,2506.0,9,Yes
+1904,Amisulpride Tablets IP 200 mg [1904],Central Nervous System (CNS),200 mg,normal,86,7.0,17.95,19.9,23.6,4644.0,,No
+2223,Amisulpride Tablets IP 300mg [2223],Ortho,300 mg,normal,11,8.0,25.27,29.7,35.0,7812.0,,No
+784,Amisulpride Tablets IP 50mg [784],Central Nervous System (CNS),50 mg,normal,89,3.1,6.14,6.84,8.0,1346.0,,No
+786,Amitriptyline Hydrochloride Tablets IP 10mg [786],Central Nervous System (CNS),10 mg,normal,153,0.66,1.8,2.24,2.5,568.0,55,No
+785,Amitriptyline Hydrochloride Tablets IP 25mg [785],Central Nervous System (CNS),25 mg,normal,136,0.59,2.2,2.4,2.6,653.0,,No
+1906,Amitriptyline Hydrochloride Tablets IP 50 mg [1906],Central Nervous System (CNS),50 mg,normal,24,1.5,2.69,3.83,4.5,839.0,,No
+1905,Amitriptyline Hydrochloride Tablets IP 75 mg [1905],Central Nervous System (CNS),75 mg,normal,32,2.0,3.1,4.7,5.94,972.0,,No
+2050,Amlodipine Tablet IP 10mg [2050],Cardiovascular System (CVS),10 mg,normal,103,1.0,3.2,4.5,5.4,1260.0,,No
+264,Amlodipine Tablets IP 5mg [264],Cardiovascular System (CVS),5 mg,normal,288,0.55,1.92,2.5,2.94,702.0,52,No
+42,Amoxycillin Trihydrate Dispersible Tablets IP 125 mg [42],Antibiotic,125 mg,dispersible,54,1.2,1.9,2.33,2.75,405.0,,No
+788,Anastrozole Tablets IP 1mg [788],Oncology,1 mg,normal,45,7.8,40.0,49.7,59.8,15084.0,,No
+1512,Apremilast Tablets 10mg [1512],Derma Care,10 mg,normal,3,8.0,16.4,19.79,22.5,4244.0,,No
+1513,Apremilast Tablets 20mg [1513],Derma Care,20 mg,normal,2,10.0,25.13,25.76,26.39,5672.0,,No
+1514,Apremilast Tablets 30 mg [1514],Derma Care,30 mg,normal,12,13.8,25.0,25.4,29.55,4176.0,,No
+1912,Aripiprazole Tablets IP 10 mg [1912],Central Nervous System (CNS),10 mg,normal,62,2.5,6.3,8.18,10.5,2043.0,23,No
+1913,Aripiprazole Tablets IP 15 mg [1913],Central Nervous System (CNS),15 mg,normal,48,3.5,8.72,10.52,14.3,2527.0,,No
+1911,Aripiprazole Tablets IP 2.5 mg [1911],Central Nervous System (CNS),2.5 mg,normal,2,1.0,4.1,4.3,4.5,1188.0,,No
+1914,Aripiprazole Tablets IP 20 mg [1914],Central Nervous System (CNS),20 mg,normal,33,4.5,9.9,13.4,16.92,3204.0,,No
+1916,Aripiprazole Tablets IP 30 mg [1916],Central Nervous System (CNS),30 mg,normal,29,3.0,13.9,15.76,24.5,4592.0,,No
+1125,Aripiprazole Tablets IP 5mg [1125],Central Nervous System (CNS),5 mg,normal,29,1.4,4.7,5.6,7.0,1512.0,,No
+793,Atenolol Tablets IP 25mg [793],Cardiovascular System (CVS),25 mg,normal,61,0.43,1.21,1.5,1.94,384.0,,No
+265,Atenolol Tablets IP 50 mg [265],Cardiovascular System (CVS),50 mg,normal,121,0.47,1.4,1.89,2.19,512.0,56,No
+266,Atorvastatin Tablets IP 10mg [266],Cardiovascular System (CVS),10 mg,normal,675,0.88,5.05,5.7,6.2,1735.0,31,No
+267,Atorvastatin Tablets IP 20mg [267],Cardiovascular System (CVS),20 mg,normal,533,1.21,9.07,11.0,13.5,3524.0,,No
+456,Atorvastatin Tablets IP 40 mg [456],Cardiovascular System (CVS),40 mg,normal,246,2.2,14.5,17.83,19.98,5626.0,,No
+2076,Atorvastatin Tablets IP 5mg [2076],Cardiovascular System (CVS),5 mg,normal,67,1.0,3.17,4.01,6.13,1084.0,,No
+2148,Atorvastatin Tablets IP 80mg [2148],Cardiovascular System (CVS),80 mg,normal,70,3.5,22.8,28.85,34.0,9126.0,,No
+412,Azathioprine Tablets IP 50 mg [412],Immunosuppresant,50 mg,normal,53,4.5,9.0,9.8,10.7,1908.0,,No
+1520,Azilsartan Medoxomil Tablets 40mg [1520],Cardiovascular System (CVS),40 mg,normal,49,6.4,7.93,10.45,13.12,1458.0,,No
+49,Azithromycin 250 mg film coated Tablet IP [49],Antibiotic,250 mg,normal,1493,4.0,10.42,11.0,11.83,2520.0,,No
+48,Azithromycin Dispersible Tablets 100mg [48],Antibiotic,100 mg,dispersible,86,2.7,5.38,6.0,6.96,1188.0,,No
+18,Azithromycin Tablets IP 250 mg [18],Antibiotic,250 mg,normal,1493,7.5,10.42,11.0,11.83,1260.0,,No
+72,Azithromycin Tablets IP 500 mg [72],Antibiotic,500 mg,normal,1916,14.0,20.67,22.33,23.65,3000.0,,No
+518,Baclofen Tablets IP 10 mg [518],Analgesic/Antipyreti c/Anti-Inflammatory,10 mg,normal,79,1.1,9.0,10.2,11.3,3276.0,,No
+2155,Benidipine Hydrochloride Tablets 4mg [2155],Cardiovascular System (CVS),4 mg,normal,51,1.5,6.0,7.5,8.5,2160.0,20,Yes
+1524,Bepotastine Besilate Tablets 10mg [1524],Anti-Histaminic,10 mg,normal,5,6.5,11.8,11.88,15.9,1937.0,,No
+1525,Betahistine Tablets IP 16 mg [1525],Central Nervous System (CNS),16 mg,normal,491,1.07,7.08,7.9,9.0,2460.0,11,Yes
+1526,Betahistine Tablets IP 24 mg [1526],Central Nervous System (CNS),24 mg,normal,100,1.6,11.0,12.08,15.0,3772.0,,No
+316,Betahistine Tablets IP 8 mg [316],Central Nervous System (CNS),8 mg,normal,317,0.88,3.99,4.5,5.0,1303.0,,No
+501,Betamethasone Sodium Phosphate Tablets IP 0.5 mg [501],Steroids & Hormones,0.5 mg,normal,56,0.4,0.35,0.42,0.57,8.0,,No
+806,Bicalutamide Tablets IP 50mg [806],Oncology,50 mg,normal,28,13.7,38.77,42.5,47.67,10366.0,,No
+1528,Bilastine Tablets 20 mg [1528],Anti-Histaminic,20 mg,normal,90,6.6,11.5,12.8,13.9,2232.0,,No
+673,Biotin Tablets 10mg [673],Supplement/Vitamin/ Mineral,10 mg,normal,1,3.4,14.5,14.5,14.5,3996.0,,No
+180,Bisacodyl Tablets IP 5mg [180],Gastrointestinal (GIT),5 mg,normal,28,0.6,0.95,1.07,1.2,171.0,,No
+1531,Bisoprolol Fumarate Tablets 2.5 mg [1531],Cardiovascular System (CVS),2.5 mg,normal,43,2.2,3.0,4.0,5.1,648.0,,No
+423,Bisoprolol Tablets 5 mg [423],Cardiovascular System (CVS),5 mg,normal,47,3.3,4.0,5.5,8.0,792.0,,No
+1919,Bromocriptine Mesylate Tablets IP 1.25 mg [1919],Central Nervous System (CNS),1.25 mg,normal,8,3.5,6.5,10.81,11.32,2631.0,,No
+812,Bromocriptine Mesylate Tablets IP 2.5mg [812],Central Nervous System (CNS),2.5 mg,normal,12,8.8,11.77,14.3,24.6,1980.0,,No
+1920,Bupropion Prolonged- release Tablets IP 150 mg [1920],Central Nervous System (CNS),150 mg,slow,26,4.5,9.2,11.35,14.29,2466.0,,No
+814,Cabergoline Tablets IP 0.5mg [814],Gynaecology,0.5 mg,normal,26,42.5,62.0,78.63,99.75,13005.0,,No
+816,Calcium Acetate Tablets 667mg [816],Supplement/Vitamin/ Mineral,667 mg,normal,3,2.8,4.8,5.4,5.8,936.0,,No
+1435,Capecitabine Tablets IP 500mg [1435],Oncology,500 mg,normal,53,25.0,123.0,138.5,150.0,40860.0,,No
+1152,Carbamazepine Prolonged-release Tablets IP 200mg [1152],Central Nervous System (CNS),200 mg,slow,30,1.5,1.48,1.6,2.0,35.0,,No
+317,Carbamazepine Tablets IP 100 mg [317],Central Nervous System (CNS),100 mg,normal,18,0.8,0.8,0.89,1.0,33.0,,No
+318,Carbamazepine Tablets IP 200mg [318],Central Nervous System (CNS),200 mg,normal,55,0.8,1.31,1.6,1.74,288.0,62,No
+505,Carbimazole Tablets IP 10 mg [505],Anti-Thyroid,10 mg,normal,7,0.77,3.58,4.0,4.6,1163.0,,No
+507,Carbimazole Tablets IP 5 mg [507],Anti-Thyroid,5 mg,normal,7,1.1,2.06,2.35,2.36,450.0,,No
+2088,Carvedilol Phosphate Extended Release Tablets 10mg [2088],Cardiovascular System (CVS),10 mg,slow,8,1.7,7.0,9.0,10.09,2628.0,,No
+2089,Carvedilol Phosphate Extended Release Tablets 20mg [2089],Cardiovascular System (CVS),20 mg,slow,5,2.5,12.8,15.19,15.29,4570.0,,No
+2090,Carvedilol Tablets IP 12.5 mg [2090],Cardiovascular System (CVS),12.5 mg,normal,40,1.5,3.14,5.56,6.89,1463.0,,No
+424,Carvedilol Tablets IP 3.125 mg [424],Cardiovascular System (CVS),3.125 mg,normal,54,0.77,2.5,3.0,3.5,803.0,47,No
+821,Carvedilol Tablets IP 6.25mg [821],Cardiovascular System (CVS),6.25 mg,normal,52,0.77,3.45,4.43,5.0,1318.0,,No
+1241,Cefaclor Dispersible Tablets 250 mg [1241],Antibiotic,250 mg,dispersible,4,18.0,25.0,41.92,43.33,8610.0,,No
+51,Cefadroxil Dispersible Tablets 250mg [51],Antibiotic,250 mg,dispersible,48,1.7,2.8,3.75,4.0,737.0,,No
+52,Cefadroxil Tablets IP 500 mg [52],Antibiotic,500 mg,normal,125,2.2,3.83,6.98,7.6,1721.0,,No
+54,Cefixime Tablets IP 100 mg [54],Antibiotic,100 mg,normal,555,2.8,7.5,8.5,9.5,2052.0,,No
+55,Cefixime Tablets IP 200 mg [55],Antibiotic,200 mg,normal,1125,5.3,10.2,12.5,15.0,2592.0,,No
+65,Cefpodoxime Proxetil Dispersible Tablets 100 mg [65],Antibiotic,100 mg,dispersible,477,4.0,10.8,11.5,12.5,2700.0,,No
+741,Cefpodoxime Proxetil Dispersible Tablets 50 mg [741],Antibiotic,50 mg,dispersible,127,2.9,6.3,6.86,7.32,1426.0,,No
+66,Cefpodoxime Tablets IP 200 mg [66],Antibiotic,200 mg,normal,1144,7.0,17.9,19.3,22.0,4428.0,,No
+1987,Cefprozil Tablet 250 mg [1987],Antibiotic,250 mg,normal,3,15.0,29.0,60.0,65.0,16200.0,,No
+1986,Cefprozil Tablet 500 mg [1986],Antibiotic,500 mg,normal,5,30.0,84.17,87.31,92.33,20631.0,,No
+739,Cefuroxime Axetil Tablets IP 125mg [739],Antibiotic,125 mg,normal,46,5.83,12.0,13.92,16.07,2911.0,,No
+78,Cefuroxime Axetil Tablets IP 250 mg [78],Antibiotic,250 mg,normal,2,7.5,25.8,32.65,39.5,9054.0,,No
+79,Cefuroxime Axetil Tablets IP 500 mg [79],Antibiotic,500 mg,normal,4,14.2,36.5,54.67,60.25,14571.0,,No
+80,Cephalexin Dispersible Tablets 125mg [80],Antibiotic,125 mg,dispersible,35,2.1,3.0,3.8,4.54,612.0,,No
+1280,Cetirizine Tablet 10 mg [1280],Anti-Histaminic,10 mg,normal,417,0.8,1.6,1.85,2.2,378.0,,No
+240,Cetrizine Hydrochloride Tablets IP 10mg [240],Anti-Histaminic,10 mg,normal,417,0.55,1.6,1.85,2.2,468.0,,No
+1281,Chlordiazepoxide Tablets IP 10 mg [1281],Central Nervous System (CNS),10 mg,normal,42,2.1,2.0,2.75,3.5,234.0,,No
+1921,Chlordiazepoxide Tablets IP 25 mg [1921],Central Nervous System (CNS),25 mg,normal,25,2.5,3.0,3.7,4.0,432.0,,No
+305,Chloroquine Phosphate Tablets IP 250 mg [305],Anti-Malarial,250 mg,normal,40,0.5,0.6,0.65,0.82,55.0,,No
+1922,Chlorpromazine Tablets IP 100 mg [1922],Central Nervous System (CNS),100 mg,normal,24,0.6,0.68,0.85,1.2,89.0,,No
+1923,Chlorpromazine Tablets IP 50 mg [1923],Central Nervous System (CNS),50 mg,normal,21,0.5,0.41,0.69,0.98,68.0,,No
+832,Chlorthalidone Tablets IP 12.5mg [832],Cardiovascular System (CVS),12.5 mg,normal,30,1.43,4.95,5.34,6.99,1408.0,,No
+1283,Chlorthalidone Tablets IP 6.25 mg [1283],Cardiovascular System (CVS),6.25 mg,normal,24,1.87,3.37,4.22,4.9,848.0,,No
+1564,Cholecalciferol Chewable Tablets 60000 IU [1564],Supplement/Vitamin/ Mineral,60000 iu,chewable,13,4.13,25.0,27.13,30.16,8280.0,,No
+1565,Cilnidipine Tablets IP 10 mg [1565],Cardiovascular System (CVS),10 mg,normal,196,1.65,6.0,7.05,8.5,1944.0,25,No
+837,Cilnidipine Tablets IP 20mg [837],Cardiovascular System (CVS),20 mg,normal,80,1.98,9.6,10.9,13.05,3211.0,,No
+1566,Cilnidipine Tablets IP 5 mg [1566],Cardiovascular System (CVS),5 mg,normal,118,1.1,3.87,4.63,5.75,1272.0,,No
+838,Cilostazol Tablets IP 50mg [838],Cardiovascular System (CVS),50 mg,normal,23,6.6,8.4,10.7,12.45,1476.0,,No
+1285,Cinitapride Tablets 1 mg [1285],Gastrointestinal (GIT),1 mg,normal,17,3.0,6.9,7.99,10.5,1796.0,,No
+1112,Cinnarizine Tablets IP 25mg [1112],Central Nervous System (CNS),25 mg,normal,114,0.77,2.0,3.0,3.86,803.0,47,No
+1568,Cinnarizine Tablets IP 75mg [1568],Central Nervous System (CNS),75 mg,normal,48,1.5,5.19,6.65,7.84,1854.0,,No
+85,Ciprofloxacin Hydrochloride Tablets IP 250 mg [85],Antibiotic,250 mg,normal,403,1.1,2.7,3.16,3.48,742.0,,No
+86,Ciprofloxacin Hydrochloride Tablets IP 500 mg [86],Antibiotic,500 mg,normal,683,2.0,4.6,5.8,6.15,1368.0,,No
+840,Citicoline Tablets IP 500mg [840],Central Nervous System (CNS),500 mg,normal,215,22.11,42.0,46.4,53.3,8744.0,1,Yes
+740,Clarithromycin Tablets IP 250 mg [740],Antibiotic,250 mg,normal,113,8.2,22.13,25.0,28.4,6048.0,,No
+380,Clarithromycin Tablets IP 500 mg [380],Antibiotic,500 mg,normal,76,18.0,40.5,48.54,54.25,10994.0,,No
+1110,Clobazam Tablet IP 5mg [1110],Central Nervous System (CNS),5 mg,normal,74,1.5,4.0,4.75,5.5,1170.0,,No
+1574,Clobazam Tablets IP 10 mg [1574],Central Nervous System (CNS),10 mg,normal,77,2.13,7.5,8.4,9.2,2256.0,19,Yes
+337,Clomifene Citrate Tablets IP 50 mg [337],Gynaecology,50 mg,normal,76,2.2,5.9,7.05,8.38,1746.0,,No
+1123,Clomipramine Hydrochloride Sustained release Tablets 75mg [1123],Central Nervous System (CNS),75 mg,slow,13,5.5,12.8,14.58,15.6,3269.0,,No
+1932,Clomipramine Hydrochloride Tablets 10mg [1932],Central Nervous System (CNS),10 mg,normal,14,1.2,1.91,2.52,2.75,475.0,,No
+1933,Clomipramine Hydrochloride Tablets 25mg [1933],Central Nervous System (CNS),25 mg,normal,30,2.0,3.25,4.54,6.07,913.0,,No
+1934,Clomipramine Hydrochloride Tablets 50mg [1934],Central Nervous System (CNS),50 mg,normal,31,3.5,6.07,7.9,9.65,1584.0,,No
+1931,Clonazepam Mouth Dissolving Tablets 0.25 mg [1931],Central Nervous System (CNS),0.25 mg,mouth_dissolving,84,1.0,1.7,1.82,2.0,297.0,61,No
+319,Clonazepam Tablets IP 0.5 mg [319],Central Nervous System (CNS),0.5 mg,normal,201,0.55,2.3,2.92,3.25,851.0,46,No
+844,Clonazepam Tablets IP 1mg [844],Central Nervous System (CNS),1 mg,normal,85,0.88,3.25,3.9,4.26,1087.0,,No
+268,Clonidine Tablets IP 100 mcg [268],Cardiovascular System (CVS),100 mcg,normal,13,1.1,1.51,2.0,2.4,324.0,,No
+269,Clopidogrel Tablets IP 75mg [269],Cardiovascular System (CVS),75 mg,normal,193,1.87,4.3,5.95,7.1,1469.0,32,No
+1937,Clozapine Tablets IP 100 mg [1937],Central Nervous System (CNS),100 mg,normal,54,4.0,6.35,7.45,8.39,1241.0,38,No
+1935,Clozapine Tablets IP 25 mg [1935],Central Nervous System (CNS),25 mg,normal,46,1.5,1.81,2.45,2.8,342.0,,No
+1936,Clozapine Tablets IP 50 mg [1936],Central Nervous System (CNS),50 mg,normal,48,2.5,4.0,4.68,5.26,786.0,,No
+583,Cyproheptadine Tablets IP 4 mg [583],Gastrointestinal (GIT),4 mg,normal,49,0.4,0.98,1.27,1.74,313.0,,No
+2014,Daclatasvir Tablets 60 mg [2014],Hepato-Protective,60 mg,normal,14,33.21,206.17,214.29,232.14,65186.0,,No
+1592,Dapagliflozin Tablets 10 mg [1592],Anti-Diabetic,10 mg,normal,182,3.2,11.93,14.0,15.0,3888.0,3,Yes
+2101,Dapagliflozin Tablets 5mg [2101],Anti-Diabetic,5 mg,normal,82,2.5,8.5,9.95,13.0,2682.0,,No
+502,Deflazacort Tablets 6 mg [502],Anti-Histaminic,6 mg,normal,1419,2.38,8.4,8.9,9.8,2346.0,,No
+2102,Desloratadine Tablets 5mg [2102],Anti-Histaminic,5 mg,normal,92,1.5,4.0,5.5,6.6,1440.0,,No
+333,Dexamethasone Tablets IP 0.5 mg [333],Steroids & Hormones,0.5 mg,normal,15,0.2,0.2,0.22,0.26,7.0,,No
+1939,Diazepam Tablets IP 10 mg [1939],Central Nervous System (CNS),10 mg,normal,17,2.0,1.5,1.98,2.9,-9.0,,No
+1938,Diazepam Tablets IP 2 mg [1938],Central Nervous System (CNS),2 mg,normal,8,0.7,0.78,1.09,1.6,142.0,,No
+320,Diazepam Tablets IP 5 mg [320],Central Nervous System (CNS),5 mg,normal,38,0.6,0.88,1.29,1.5,247.0,,No
+1597,Diclofenac Prolonged release Tablets IP 75 mg [1597],Analgesic/Antipyreti c/Anti-Inflammatory,75 mg,slow,9,1.0,3.8,4.5,7.5,1260.0,,No
+9,Diclofenac Sodium Prolonged Release Tablets IP 100 mg [9],Analgesic/Antipyreti c/Anti-Inflammatory,100 mg,slow,63,1.21,2.67,4.03,6.0,1015.0,,No
+183,Dicyclomine Tablets IP 10mg [183],Gastrointestinal (GIT),10 mg,normal,1,0.1,1.2,1.2,1.2,396.0,,No
+1154,Diethylcarbamazine Citrate Tablets IP 100mg [1154],Anthelmintic,100 mg,normal,7,0.57,0.8,1.6,1.64,372.0,,No
+386,Diethylcarbamazine Tablets IP 50 mg [386],Anthelmintic,50 mg,normal,1,0.3,0.59,0.59,0.59,104.0,,No
+428,Digoxin Tablets IP 0.25 mg [428],Cardiovascular System (CVS),0.25 mg,normal,12,0.9,0.71,1.18,1.4,101.0,,No
+425,Diltiazem Sustained Release Tablets 90 mg [425],Cardiovascular System (CVS),90 mg,slow,17,3.63,6.0,9.62,10.61,2157.0,,No
+271,Diltiazem Tablets IP 30 mg [271],Cardiovascular System (CVS),30 mg,normal,40,1.21,1.71,1.98,2.25,277.0,,No
+272,Diltiazem Tablets IP 60 mg [272],Cardiovascular System (CVS),60 mg,normal,27,1.7,3.25,3.76,4.85,741.0,,No
+601,Disulfiram Tablets IP 500 mg [601],Anti-Alcoholism,500 mg,normal,21,1.75,7.0,8.0,10.98,2250.0,,No
+2049,Divalproex Prolonged release Tablets IP 500mg [2049],Central Nervous System (CNS),500 mg,slow,123,6.5,10.4,12.0,13.5,1980.0,24,No
+2104,Divalproex Sodium Extended Release Tablets IP 250 mg [2104],Central Nervous System (CNS),250 mg,slow,105,2.5,6.41,7.5,8.5,1800.0,,No
+1602,Divalproex Tablets IP 500 mg [1602],Central Nervous System (CNS),500 mg,normal,52,3.5,7.52,10.05,13.5,2358.0,13,Yes
+186,Domperidone Tablets IP 10 mg [186],Anti-Emetic,10 mg,normal,110,0.44,1.8,2.14,2.53,614.0,,No
+875,Donepezil Hydrochloride Tablets IP 10mg [875],Central Nervous System (CNS),10 mg,normal,30,2.5,13.0,15.77,17.1,4776.0,,No
+1298,Donepezil Tablets IP 5 mg [1298],Central Nervous System (CNS),5 mg,normal,42,2.0,8.28,10.5,11.86,3060.0,,No
+2105,Dosulepin (Dothiepin) Tablets IP 50mg [2105],Central Nervous System (CNS),50 mg,normal,35,3.0,4.26,5.83,7.99,1019.0,,No
+1605,Dosulepin (or Dothiepin) Tablets 25 mg [1605],Central Nervous System (CNS),25 mg,normal,62,1.6,2.69,3.56,5.0,706.0,51,No
+1606,Dosulepine (or Dothiepin) Tablets IP 75mg [1606],Central Nervous System (CNS),75 mg,normal,48,7.2,5.0,6.89,8.7,-113.0,,No
+555,Doxofylline Tablets IP 400 mg [555],Respiratory,400 mg,normal,120,1.7,5.95,7.2,8.0,1980.0,,No
+879,Drotaverine Hydrochloride Tablets IP 40mg [879],Gastrointestinal (GIT),40 mg,normal,39,0.8,2.69,3.5,4.88,972.0,,No
+1607,Drotaverine Hydrochloride Tablets IP 80 mg [1607],Gastrointestinal (GIT),80 mg,normal,123,1.33,4.5,5.5,6.8,1500.0,,No
+1943,Duloxetine Gastro Resistant Tablets IP 30mg [1943],Central Nervous System (CNS),30 mg,gastro_resistant,2,3.0,8.99,10.45,11.9,2680.0,,No
+1302,Duloxetine Gastro- resistant Tablets IP 20 mg [1302],Central Nervous System (CNS),20 mg,gastro_resistant,2,2.7,5.4,7.15,8.9,1602.0,,No
+881,Ebastine Tablets IP 10mg [881],Anti-Histaminic,10 mg,normal,39,2.0,5.2,6.03,7.25,1449.0,,No
+882,Efavirenz Tablets IP 600mg [882],Anti-Viral,600 mg,normal,8,17.0,66.33,73.3,78.55,20267.0,,No
+2163,Enalapril Maleate Tablets IP 2.5mg [2163],Cardiovascular System (CVS),2.5 mg,normal,41,0.7,1.2,1.5,2.1,288.0,,No
+275,Enalapril Tablets IP 5 mg [275],Cardiovascular System (CVS),5 mg,normal,62,0.55,1.69,2.2,3.2,594.0,54,No
+1612,Entecavir Tablets IP 0.5 mg [1612],Hepato-Protective,0.5 mg,normal,21,10.0,74.4,75.83,82.17,23700.0,,No
+1613,Eplerenone Tablets IP 25 mg [1613],Cardiovascular System (CVS),25 mg,normal,13,13.0,21.0,22.04,24.25,3255.0,,No
+1213,Erlotinib Tablets IP 150 mg [1213],Oncology,150 mg,normal,24,70.0,284.89,323.33,558.0,91200.0,,No
+93,Erythromycin Stearate Tablets IP 250mg [93],Antibiotic,250 mg,normal,47,1.9,2.31,3.33,4.13,515.0,,No
+321,Escitalopram Tablets IP 10 mg [321],Central Nervous System (CNS),10 mg,normal,339,1.0,6.6,7.6,8.52,2376.0,12,Yes
+322,Escitalopram Tablets IP 20 mg [322],Central Nervous System (CNS),20 mg,normal,156,2.0,11.0,12.3,13.8,3708.0,,No
+1944,Escitalopram Tablets IP 5 mg [1944],Central Nervous System (CNS),5 mg,normal,168,1.5,4.0,4.6,5.01,1116.0,,No
+484,Esomeprazole Tablets IP 40 mg [484],Gastrointestinal (GIT),40 mg,normal,290,2.09,6.3,7.43,8.74,1921.0,,No
+2147,Estradiol Tablets 2mg [2147],Gynaecology,2 mg,normal,57,3.93,10.68,12.5,15.0,3086.0,,No
+632,Etamsylate Tablets 250 mg [632],Coagulants,250 mg,normal,96,0.9,4.5,5.18,6.2,1542.0,,No
+631,Etamsylate Tablets 500 mg [631],Coagulants,500 mg,normal,96,1.3,7.9,9.39,10.8,2911.0,,No
+1945,Etizolam Tablets IP 0.25mg [1945],Central Nervous System (CNS),0.25 mg,normal,96,0.7,2.7,3.3,3.9,936.0,,No
+764,Etizolam Tablets IP 0.5mg [764],Central Nervous System (CNS),0.5 mg,normal,142,0.99,4.21,4.88,5.56,1399.0,34,No
+717,Etodolac Tablets IP 300mg [717],Analgesic/Antipyreti c/Anti-Inflammatory,300 mg,normal,10,3.4,6.83,9.82,13.5,2312.0,,No
+12,Etoricoxib Tablets IP 120 mg [12],Analgesic/Antipyreti c/Anti-Inflammatory,120 mg,normal,299,3.8,11.8,12.4,13.5,3096.0,,No
+13,Etoricoxib Tablets IP 90 mg [13],Analgesic/Antipyreti c/Anti-Inflammatory,90 mg,normal,727,3.1,9.0,9.7,10.96,2376.0,,No
+191,Famotidine Tablets IP 20 mg [191],Gastrointestinal (GIT),20 mg,normal,34,0.36,0.25,0.37,0.7,3.0,,No
+192,Famotidine Tablets IP 40 mg [192],Gastrointestinal (GIT),40 mg,normal,45,0.29,0.39,0.68,1.99,141.0,,No
+1310,Faropenem Tablets 200mg [1310],Antibiotic,200 mg,normal,100,50.0,78.5,83.67,93.33,12120.0,,No
+888,Febuxostat Tablets 40mg [888],Ortho,40 mg,normal,499,2.0,8.5,9.4,10.8,2664.0,,No
+889,Febuxostat Tablets 80mg [889],Ortho,80 mg,normal,222,3.4,14.0,15.2,17.0,4248.0,,No
+442,Fenofibrate Tablets IP 160 mg [442],Cardiovascular System (CVS),160 mg,normal,15,2.97,7.9,11.43,15.5,3046.0,,No
+1311,Fenofibrate Tablets IP 145 mg [1311],Cardiovascular System (CVS),145 mg,normal,13,2.2,11.0,11.9,13.5,3492.0,,No
+246,Fexofenadine Tablets IP 120 mg [246],Anti-Histaminic,120 mg,normal,362,2.4,8.49,9.5,11.0,2556.0,,No
+247,Fexofenadine Tablets IP 180 mg [247],Anti-Histaminic,180 mg,normal,324,3.74,11.5,13.0,14.8,3334.0,,No
+1861,Finasteride Tablets IP 1mg [1861],Urology,1 mg,normal,62,1.5,4.95,6.0,7.0,1620.0,,No
+680,Finasteride Tablets IP 5mg [680],Urology,5 mg,normal,23,4.4,8.72,12.99,18.0,3092.0,,No
+1312,Flavoxate Tablets IP 200 mg [1312],Urology,200 mg,normal,123,4.0,12.4,14.0,16.0,3600.0,,No
+1246,Fluconazole Tablets IP 150 mg [1246],Anti-Fungal,150 mg,normal,876,5.5,12.0,13.0,16.25,2700.0,,No
+323,Flunarizine Tablets IP 10 mg [323],Central Nervous System (CNS),10 mg,normal,215,0.8,4.15,4.58,5.0,1361.0,35,No
+324,Flunarizine Tablets IP 5 mg [324],Central Nervous System (CNS),5 mg,normal,99,0.7,2.2,2.7,3.0,720.0,,No
+677,Flupentixol Tablets 0.5 mg [677],Central Nervous System (CNS),0.5 mg,normal,39,1.1,3.94,4.5,5.0,1224.0,,No
+1124,Fluvoxamine Maleate Tablets IP 100mg [1124],Central Nervous System (CNS),100 mg,normal,37,7.4,21.6,24.6,28.8,6192.0,,No
+224,Folic Acid Tablets IP 5 mg [224],Supplement/Vitamin/ Mineral,5 mg,normal,31,0.29,1.27,1.45,1.9,418.0,,No
+279,Frusemide Tablets IP 40 mg [279],Diuretic,40 mg,normal,5,0.5,0.54,0.93,3.6,155.0,,No
+193,Furazolidone Tablets IP 100 mg [193],Gastrointestinal (GIT),100 mg,normal,1,0.1,1.2,1.2,1.2,396.0,,No
+1319,Gabapentin Tablets IP 100 mg [1319],Central Nervous System (CNS),100 mg,normal,82,1.54,5.98,6.5,7.5,1786.0,29,No
+1214,Gefitinib Tablets IP 250 mg [1214],Oncology,250 mg,normal,50,44.0,250.0,341.0,402.3,106920.0,,No
+133,Glibenclamide Tablets IP 2.5 mg [133],Anti-Diabetic,2.5 mg,normal,7,0.3,0.27,0.35,0.74,19.0,,No
+134,Glibenclamide Tablets IP 5 mg [134],Anti-Diabetic,5 mg,normal,28,0.55,0.62,0.86,1.15,113.0,,No
+368,Gliclazide Extended release Tablets 60 mg [368],Anti-Diabetic,60 mg,slow,52,4.4,8.25,10.8,12.8,2304.0,14,Yes
+135,Gliclazide Tablets IP 40 mg [135],Anti-Diabetic,40 mg,normal,61,1.54,2.43,3.29,4.73,630.0,,No
+136,Gliclazide Tablets IP 80 mg [136],Anti-Diabetic,80 mg,normal,120,2.4,3.29,4.6,6.4,792.0,49,No
+747,Glimepiride Tablets IP 3mg [747],Anti-Diabetic,3 mg,normal,57,0.66,5.0,6.63,9.9,2150.0,,No
+137,Glimepiride Tablets IP 1mg [137],Anti-Diabetic,1 mg,normal,345,0.44,2.6,3.4,3.93,1066.0,42,No
+138,Glimepiride Tablets IP 2mg [138],Anti-Diabetic,2 mg,normal,341,0.55,4.0,5.0,5.99,1602.0,,No
+748,Glimepiride Tablets IP 4mg [748],Anti-Diabetic,4 mg,normal,85,0.8,6.5,8.5,11.7,2772.0,,No
+141,Glipizide Tablet IP 5 mg [141],Anti-Diabetic,5 mg,normal,28,0.5,0.51,0.66,0.9,56.0,,No
+906,Glyceryl Trinitrate Controlled Release Tablets 2.6mg (Nitroglycerin Controlled Release Tablets) [906],Cardiovascular System (CVS),2.6 mg,slow,61,2.47,4.5,5.18,6.27,977.0,43,No
+392,Griseofulvin Tablets IP 250 mg [392],Anti-Fungal,250 mg,normal,34,1.6,1.62,1.97,2.9,132.0,,No
+912,Hydrochlorothiazide Tablets IP 12.5mg [912],Cardiovascular System (CVS),12.5 mg,normal,11,0.6,0.97,1.01,1.22,147.0,,No
+1476,Hydroxychloroquine Tablet IP 400 mg [1476],Anti-Malarial,400 mg,normal,20,8.2,11.5,12.67,14.85,1608.0,,No
+509,Hydroxychloroquine Tablets IP 200 mg [509],Anti-Malarial,200 mg,normal,68,3.6,6.0,6.28,6.65,963.0,,No
+1847,Hydroxychloroquine Tablets IP 200mg [1847],Anti-Malarial,200 mg,normal,68,5.59,6.0,6.28,6.65,246.0,,No
+915,Hydroxyzine Hydrochloride Tablets IP 10mg [915],Anti-Histaminic,10 mg,normal,116,0.77,1.9,2.2,2.69,515.0,,No
+1662,Hydroxyzine Tablets IP 25mg [1662],Anti-Histaminic,25 mg,normal,226,0.8,3.0,3.66,4.36,1029.0,,No
+194,Hyoscine Butylbromide Tablets IP 10 mg [194],Gastrointestinal (GIT),10 mg,normal,8,1.6,2.75,2.89,2.91,464.0,,No
+15,Ibuprofen Tablets IP 200 mg [15],Analgesic/Antipyreti c/Anti-Inflammatory,200 mg,normal,13,0.3,0.38,0.46,0.75,58.0,,No
+16,Ibuprofen Tablets IP 400 mg [16],Analgesic/Antipyreti c/Anti-Inflammatory,400 mg,normal,25,0.53,0.65,0.73,1.29,70.0,,No
+2174,Ilaprazole Tablets 10mg [2174],Gastrointestinal (GIT),10 mg,normal,29,2.5,8.6,9.5,11.0,2520.0,,No
+1434,Imatinib mesylate FC Tablets IP 400mg [1434],Oncology,400 mg,normal,35,35.0,207.5,251.94,272.2,78098.0,,No
+916,Imatinib Mesylate Tablets IP 400mg [916],Oncology,400 mg,normal,35,22.5,207.5,251.94,272.2,82598.0,,No
+917,Imipramine Hydrochloride Tablets IP 25mg [917],Central Nervous System (CNS),25 mg,normal,37,0.5,0.87,0.96,1.1,167.0,,No
+438,Indapamide Tablets IP 1.5 mg [438],Cardiovascular System (CVS),1.5 mg,normal,3,2.6,4.96,6.0,7.5,1224.0,,No
+283,Isosorbide Dinitrate Tablets IP 10mg [283],Cardiovascular System (CVS),10 mg,normal,8,0.42,0.91,1.11,1.92,247.0,,No
+443,Isosorbide Dinitrate Tablets IP 5 mg [443],Cardiovascular System (CVS),5 mg,normal,1,0.4,0.51,0.51,0.51,39.0,,No
+433,Isosorbide Mononitrate Sustained Release Tablets 30 mg [433],Cardiovascular System (CVS),30 mg,slow,22,2.33,4.6,5.0,5.14,960.0,,No
+923,Isosorbidemononitrat e Tablets IP 20mg [923],Cardiovascular System (CVS),20 mg,normal,40,0.8,2.29,3.04,3.64,805.0,,No
+924,Isoxsuprine Hydrochloride Tablets IP 10mg [924],Cardiovascular System (CVS),10 mg,normal,55,0.9,1.5,2.1,2.79,430.0,58,No
+491,Itopride Tablets IP 50 mg [491],Gastrointestinal (GIT),50 mg,normal,25,3.6,4.82,5.4,8.76,648.0,,No
+1671,Ivabradine Tablets 5mg [1671],Cardiovascular System (CVS),5 mg,normal,50,6.0,13.5,17.15,20.47,4014.0,2,Yes
+407,Ivermectin Dispersible Tablets 12 mg [407],Anthelmintic,12 mg,dispersible,17,2.31,24.03,37.0,37.25,12488.0,,No
+400,Ketoconazole Tablets IP 200 mg [400],Anti-Fungal,200 mg,normal,155,2.8,14.5,15.9,17.9,4716.0,,No
+2061,Ketorolac Tromethamine Dispersible Tablet 10 mg [2061],Analgesic/Antipyreti c/Anti-Inflammatory,10 mg,dispersible,74,1.0,5.0,5.5,6.5,1620.0,,No
+519,Ketorolac Tromethamine Tablets IP 10mg [519],Analgesic/Antipyreti c/Anti-Inflammatory,10 mg,normal,39,1.0,3.65,5.0,6.0,1440.0,,No
+766,L-Methylfolate calcium 7.5mg Tablet [766],Supplement/Vitamin/ Mineral,7.5 mg,normal,3,5.9,14.9,14.9,16.5,3240.0,,No
+450,Labetalol Tablets IP 100 mg [450],Cardiovascular System (CVS),100 mg,normal,39,4.5,12.9,14.9,17.0,3744.0,,No
+2113,Lacosamide Tablets 100mg [2113],Central Nervous System (CNS),100 mg,normal,24,5.6,12.0,13.15,13.9,2718.0,,No
+1448,Lamotrigine Dispersible Tablets IP 100mg [1448],Central Nervous System (CNS),100 mg,dispersible,20,4.0,12.79,15.2,16.5,4032.0,,No
+1946,Lamotrigine Dispersible Tablets IP 25mg [1946],Central Nervous System (CNS),25 mg,dispersible,15,1.5,4.1,5.5,7.14,1440.0,,No
+1947,Lamotrigine Dispersible Tablets IP 50mg [1947],Central Nervous System (CNS),50 mg,dispersible,22,2.0,6.3,8.65,10.7,2394.0,,No
+931,Lamotrigine Tablets 100mg [931],Central Nervous System (CNS),100 mg,normal,17,4.4,10.5,12.4,19.5,2880.0,,No
+933,Leflunomide Tablets IP 20mg [933],Ortho,20 mg,normal,32,7.4,19.04,20.52,21.93,4723.0,,No
+935,Letrozole Tablets IP 2.5mg [935],Oncology,2.5 mg,normal,144,3.4,20.8,31.4,36.0,10080.0,,No
+1680,Levetiracetam Tablets IP 1000 mg [1680],Central Nervous System (CNS),1000 mg,normal,43,12.0,24.5,28.7,32.5,6012.0,,No
+1681,Levetiracetam Tablets IP 250 mg [1681],Central Nervous System (CNS),250 mg,normal,105,3.0,5.9,6.41,6.8,1226.0,,No
+508,Levetiracetam Tablets IP 500 mg [508],Central Nervous System (CNS),500 mg,normal,199,6.82,12.0,12.7,13.2,2117.0,22,No
+1682,Levetiracetam Tablets IP 750 mg [1682],Central Nervous System (CNS),750 mg,normal,60,9.0,17.84,19.87,21.68,3913.0,,No
+1335,Levo-Thyroxine (Synthetic) Tablet 100 mcg [1335],Anti-Thyroid,100 mcg,normal,69,0.6,1.19,1.25,1.33,234.0,63,No
+500,Levo-Thyroxine Sodium Tablets IP 100 mcg [500],Anti-Thyroid,100 mcg,normal,69,0.64,1.19,1.25,1.33,220.0,,No
+506,Levo-Thyroxine Tablets IP 50 mcg [506],Anti-Thyroid,50 mcg,normal,65,0.45,1.0,1.07,1.2,223.0,,No
+939,Levocarnitine Tablets IP 500mg [939],Supplement/Vitamin/ Mineral,500 mg,normal,37,5.6,18.0,21.0,26.2,5544.0,,No
+1683,Levocetirizine Dihydrochloride Tablets IP 10mg [1683],Anti-Histaminic,10 mg,normal,140,0.93,4.0,5.55,6.9,1662.0,,No
+248,Levocetrizine Tablets IP 5 mg [248],Anti-Histaminic,5 mg,normal,1517,0.77,2.9,3.3,3.87,911.0,,No
+95,Levofloxacin Tablets IP 250mg [95],Antibiotic,250 mg,normal,366,1.8,4.2,4.5,5.0,973.0,,No
+96,Levofloxacin Tablets IP 500mg [96],Antibiotic,500 mg,normal,1274,3.3,7.5,8.0,8.59,1692.0,,No
+2044,Levonorgestrel Tablet IP 1.5 mg [2044],Gynaecology,1.5 mg,normal,17,20.0,75.0,89.5,99.0,25020.0,,No
+945,Levosulpiride Tablets 25mg [945],Gastrointestinal (GIT),25 mg,normal,91,1.1,6.5,7.5,8.05,2304.0,,No
+1948,Levosulpiride Tablets 50 mg [1948],Gastrointestinal (GIT),50 mg,normal,18,2.2,8.3,10.2,13.0,2880.0,,No
+1949,Levosulpiride Tablets 75 mg [1949],Gastrointestinal (GIT),75 mg,normal,5,3.3,13.1,14.6,15.4,4068.0,,No
+1696,Linagliptin Tablets 5mg [1696],Anti-Diabetic,5 mg,normal,14,4.5,13.3,15.0,16.9,3780.0,,No
+382,Linezolid Tablets IP 600 mg [382],Antibiotic,600 mg,normal,397,16.5,33.57,36.0,41.67,7020.0,,No
+1149,Lisinopril Tablets IP 10mg [1149],Cardiovascular System (CVS),10 mg,normal,30,1.53,5.5,7.1,9.52,2002.0,,No
+286,Lisinopril Tablets IP 5mg [286],Cardiovascular System (CVS),5 mg,normal,42,1.0,3.0,3.6,6.35,937.0,,No
+947,Lithium Carbonate Prolonged Release Tablets IP 450mg [947],Central Nervous System (CNS),450 mg,slow,28,2.0,2.95,4.03,4.6,732.0,,No
+562,Loratadine Tablets IP 10mg [562],Anti-Histaminic,10 mg,normal,123,1.0,3.48,4.0,4.75,1080.0,,No
+948,Lorazepam Tablets IP 1mg [948],Central Nervous System (CNS),1 mg,normal,90,1.1,1.48,1.8,2.1,252.0,,No
+949,Lorazepam Tablets IP 2mg [949],Central Nervous System (CNS),2 mg,normal,100,1.2,2.2,2.5,2.75,468.0,57,No
+288,Losartan Tablets IP 25mg [288],Cardiovascular System (CVS),25 mg,normal,152,0.77,2.2,2.6,3.09,659.0,,No
+289,Losartan Tablets IP 50mg [289],Cardiovascular System (CVS),50 mg,normal,219,1.21,4.04,4.6,5.19,1220.0,39,No
+1341,Mebendazole Tablets IP 100 mg [1341],Anthelmintic,100 mg,normal,16,1.5,1.0,1.88,2.62,135.0,,No
+1342,Mebeverine Hydrochloride Tablets IP 200mg [1342],Gastrointestinal (GIT),200 mg,normal,2,5.6,2.14,7.07,12.0,530.0,,No
+954,Medroxyprogesterone Acetate Tablets IP 10mg [954],Gynaecology,10 mg,normal,54,2.6,5.45,5.6,6.0,1080.0,,No
+1166,Mefenamic Acid Tablets 250 mg [1166],Analgesic/Antipyreti c/Anti-Inflammatory,250 mg,normal,14,1.0,1.88,1.98,2.1,353.0,,No
+1167,Mefenamic Acid Tablets 500 mg [1167],Analgesic/Antipyreti c/Anti-Inflammatory,500 mg,normal,15,1.7,2.4,2.7,3.1,360.0,,No
+956,Mefloquine Hydrochloride Tablets IP 250mg [956],Anti-Malarial,250 mg,normal,20,28.5,40.0,47.92,54.88,6990.0,,No
+736,Megestrol Acetate Tablets IP 40mg [736],Oncology,40 mg,normal,8,14.0,25.0,25.98,27.3,4311.0,,No
+957,Memantine Hydrochloride Tablets IP 10mg [957],Central Nervous System (CNS),10 mg,normal,18,2.5,14.0,15.7,20.1,4752.0,,No
+1485,Mesalazine Prolonged release Tablets IP 1200 mg [1485],Gastrointestinal (GIT),1200 mg,slow,18,13.8,25.9,28.79,31.9,5395.0,,No
+372,Metformin Hydrochloride Prolonged release Tablets IP 500 mg [372],Anti-Diabetic,500 mg,slow,245,1.1,1.85,2.0,2.22,324.0,60,No
+144,Metformin Hydrochloride Sustained Release Tablets IP 1000 mg [144],Anti-Diabetic,1000 mg,slow,195,1.32,3.39,3.71,4.0,859.0,,No
+145,Metformin Hydrochloride Tablets IP 500mg [145],Anti-Diabetic,500 mg,normal,154,0.66,1.29,1.65,1.96,355.0,59,No
+960,Metformin Sustained Release Tablets IP 850mg [960],Anti-Diabetic,850 mg,slow,19,1.98,2.7,3.6,4.48,583.0,,No
+2114,Methotrexate Tablets IP 10mg [2114],Oncology,10 mg,normal,16,3.0,11.8,13.05,14.15,3616.0,,No
+2048,Methotrexate Tablets IP 2.5mg [2048],Oncology,2.5 mg,normal,31,1.5,4.3,4.9,5.05,1224.0,,No
+2115,Methotrexate Tablets IP 5mg [2115],Oncology,5 mg,normal,27,2.0,6.75,7.9,8.81,2124.0,,No
+413,Methotrexate Tablets IP 7.5 mg [413],Oncology,7.5 mg,normal,30,2.5,10.0,11.7,13.19,3312.0,,No
+326,Methyl Ergometrine Tablets IP 0.125 mg [326],Central Nervous System (CNS),0.125 mg,normal,36,1.0,5.2,6.83,8.32,2101.0,,No
+1961,Methylcobalamin Tablet 1500mcg [1961],Supplement/Vitamin/ Mineral,1500 mcg,normal,21,2.5,5.9,7.5,9.9,1800.0,,No
+1962,Methylcobalamin Tablet 500mcg [1962],Supplement/Vitamin/ Mineral,500 mcg,normal,26,1.5,3.78,4.85,6.0,1206.0,,No
+1237,Methyldopa Tablets IP 500 mg [1237],Cardiovascular System (CVS),500 mg,normal,3,5.0,4.68,9.9,27.6,1764.0,,No
+2116,Methylprednisolone Tablets IP 16mg [2116],Steroids & Hormones,16 mg,normal,193,4.0,9.78,11.5,12.5,2700.0,,No
+1348,Methylprednisolone Tablets IP 4mg [1348],Steroids & Hormones,4 mg,normal,432,1.65,4.5,5.1,5.55,1242.0,,No
+199,Metoclopramide Tablets IP 10 mg [199],Gastrointestinal (GIT),10 mg,normal,24,0.8,0.8,1.1,1.44,108.0,,No
+291,Metoprolol Extended release Tablets IP 50mg [291],Cardiovascular System (CVS),50 mg,slow,145,0.99,5.3,5.84,6.3,1746.0,30,No
+2118,Metoprolol Succinate Extended Release Tablets IP 12.5mg [2118],Cardiovascular System (CVS),12.5 mg,slow,11,1.0,2.96,3.28,3.75,821.0,,No
+1708,Metoprolol Succinate Prolonged release tablets IP 25mg [1708],Cardiovascular System (CVS),25 mg,slow,138,1.1,3.76,4.0,4.31,1044.0,,No
+201,Metronidazole Tablets IP 200mg [201],Antibiotic,200 mg,normal,10,0.4,0.46,0.7,0.85,108.0,,No
+202,Metronidazole Tablets IP 400mg [202],Antibiotic,400 mg,normal,26,0.7,0.82,1.19,1.75,177.0,,No
+360,Mifepristone Tablets IP 200 mg [360],Gynaecology,200 mg,normal,33,67.0,131.25,326.94,355.0,93578.0,,No
+1862,Mirabegron Extended-release Tablets 25 mg [1862],Urology,25 mg,slow,17,10.0,22.9,23.5,24.2,4860.0,,No
+1863,Mirabegron Extended-release Tablets 50 mg [1863],Urology,50 mg,slow,15,14.5,30.8,35.1,38.9,7416.0,,No
+968,Mirtazapine Tablets IP 15mg [968],Central Nervous System (CNS),15 mg,normal,70,3.0,6.4,8.32,9.8,1917.0,26,No
+1950,Mirtazapine Tablets IP 30 mg [1950],Central Nervous System (CNS),30 mg,normal,45,4.5,11.6,14.46,17.2,3587.0,,No
+1353,Mirtazapine Tablets IP 7.5mg [1353],Central Nervous System (CNS),7.5 mg,normal,57,1.3,4.68,5.5,6.1,1512.0,,No
+203,Misoprostol Tablets IP 200 mcg [203],Gynaecology,200 mcg,normal,36,5.0,15.5,16.95,17.55,4303.0,,No
+1354,Modafinil Tablets IP 200mg [1354],Central Nervous System (CNS),200 mg,normal,15,8.4,15.4,18.95,21.3,3799.0,,No
+251,Montelukast Sodium Tablets IP 10mg [251],Respiratory,10 mg,normal,83,1.98,8.34,10.6,13.7,3103.0,,No
+250,Montelukast Sodium Tablets IP 5mg [250],Respiratory,5 mg,normal,32,1.5,6.0,8.5,9.8,2520.0,,No
+391,Moxifloxacin Tablets 400 mg [391],Antibiotic,400 mg,normal,87,13.2,24.67,26.6,31.5,4824.0,,No
+2185,Moxonidine Tablets 0.2mg [2185],Cardiovascular System (CVS),0.2 mg,normal,17,3.6,7.0,7.7,8.7,1476.0,,No
+447,Moxonidine Tablets 0.3 mg [447],Cardiovascular System (CVS),0.3 mg,normal,21,4.7,9.9,11.0,11.73,2268.0,,No
+972,Mycophenolate Mofetil Tablets IP 500mg [972],Immunosuppresant,500 mg,normal,57,18.0,72.0,77.0,84.0,21240.0,,No
+2122,Mycophenolate Sodium Gastro- resistant Tablets 360mg [2122],Immunosuppresant,360 mg,gastro_resistant,8,14.5,73.0,77.45,79.9,22662.0,,No
+1359,Naproxen Tablets IP 250 mg [1359],Analgesic/Antipyreti c/Anti-Inflammatory,250 mg,normal,12,1.53,2.54,3.45,3.9,690.0,,No
+523,Naproxen Tablets IP 500 mg [523],Analgesic/Antipyreti c/Anti-Inflammatory,500 mg,normal,8,3.2,5.4,6.58,7.8,1215.0,,No
+976,Nebivolol Tablets IP 2.5mg [976],Cardiovascular System (CVS),2.5 mg,normal,58,2.86,4.2,5.64,7.0,1002.0,,No
+421,Nebivolol Tablets IP 5 mg [421],Cardiovascular System (CVS),5 mg,normal,78,4.4,6.4,8.05,10.2,1314.0,36,No
+1718,Nicorandil Tablet IP 10mg [1718],Cardiovascular System (CVS),10 mg,normal,33,5.0,12.49,15.9,17.5,3924.0,,No
+1719,Nicorandil Tablet IP 5mg [1719],Cardiovascular System (CVS),5 mg,normal,70,4.0,9.1,10.3,11.5,2268.0,17,Yes
+1720,Nicoumalone/Acenoc oumarol Tablets IP 1 mg [1720],Cardiovascular System (CVS),1 mg,normal,13,4.0,3.12,5.94,6.6,698.0,,No
+1721,Nicoumalone/Acenoc oumarol Tablets IP 3 mg [1721],Cardiovascular System (CVS),3 mg,normal,10,6.5,5.76,11.1,12.9,1656.0,,No
+1722,Nicoumalone/Acenoc oumarol Tablets IP 4 mg [1722],Cardiovascular System (CVS),4 mg,normal,10,1.67,6.34,11.35,15.55,3486.0,,No
+437,Nifedipine Prolonged release Tablets IP 20mg [437],Cardiovascular System (CVS),20 mg,slow,13,0.9,2.14,2.35,3.42,522.0,,No
+1723,Nifedipine Sustained Release Tablets IP 10mg [1723],Cardiovascular System (CVS),10 mg,slow,7,0.8,1.22,1.29,1.85,176.0,,No
+20,Nimesulide Tablets 100 mg [20],Analgesic/Antipyreti c/Anti-Inflammatory,100 mg,normal,423,0.66,1.5,2.04,2.8,499.0,,No
+986,Nitrazepam Tablets I.P 10mg [986],Central Nervous System (CNS),10 mg,normal,56,0.9,1.65,2.65,3.4,630.0,53,No
+987,Nitrofurantoin Tablets I.P 100mg [987],Urology,100 mg,normal,44,1.76,7.5,8.04,8.99,2259.0,,No
+2124,Nitroglycerin Controlled Release Tablets 6.4 mg [2124],Cardiovascular System (CVS),6.4 mg,slow,33,1.83,6.32,6.97,8.63,1848.0,,No
+499,Norethisterone Tablets IP 5 mg [499],Gynaecology,5 mg,normal,160,1.4,5.07,5.31,5.7,1406.0,,No
+99,Norfloxacin Tablets IP 400 mg [99],Antibiotic,400 mg,normal,96,2.1,2.01,2.8,4.4,252.0,,No
+2125,Nortriptyline Tablets IP 10mg [2125],Central Nervous System (CNS),10 mg,normal,5,1.0,2.5,4.13,4.65,1128.0,,No
+762,Nortriptyline Tablets IP 25mg [762],Central Nervous System (CNS),25 mg,normal,23,1.6,2.8,3.6,4.4,720.0,,No
+101,Ofloxacin Tablets IP 200mg [101],Antibiotic,200 mg,normal,1884,1.4,4.8,5.32,5.8,1412.0,,No
+102,Ofloxacin Tablets IP 400mg [102],Antibiotic,400 mg,normal,339,3.5,7.9,8.9,9.8,1944.0,,No
+990,Olanzapine Tablets IP 10mg [990],Central Nervous System (CNS),10 mg,normal,138,0.88,5.0,5.88,6.3,1800.0,,No
+991,Olanzapine Tablets IP 5mg [991],Central Nervous System (CNS),5 mg,normal,152,0.66,2.7,3.2,3.49,914.0,44,No
+992,Olmesartan Medoxomil Tablets IP 20mg [992],Cardiovascular System (CVS),20 mg,normal,174,1.7,6.67,8.0,9.5,2268.0,18,Yes
+432,Olmesartan Medoxomil Tablets IP 40 mg [432],Cardiovascular System (CVS),40 mg,normal,158,3.63,11.0,12.95,16.0,3355.0,,No
+2126,Ondansetron Orally disintegrating Tablets IP 8mg [2126],Anti-Emetic,8 mg,mouth_dissolving,39,1.1,7.9,8.5,9.51,2664.0,,No
+209,Ondansetron Tablets IP 4 mg [209],Anti-Emetic,4 mg,normal,381,0.66,3.7,4.4,4.9,1346.0,,No
+210,Ornidazole Tablets IP 500mg [210],Antibiotic,500 mg,normal,41,2.5,4.5,5.0,6.2,900.0,,No
+2127,Oxcarbazepine Tablets IP 150mg [2127],Central Nervous System (CNS),150 mg,normal,49,3.5,4.5,5.9,7.3,864.0,,No
+996,Oxcarbazepine Tablets IP 300mg [996],Central Nervous System (CNS),300 mg,normal,57,4.0,8.07,9.89,12.08,2120.0,21,No
+2187,Oxcarbazepine Tablets IP 600 mg [2187],Central Nervous System (CNS),600 mg,normal,35,11.2,12.69,16.8,20.8,2016.0,,No
+2060,Paracetamol Tablets IP 1000 Mg [2060],Analgesic/Antipyreti c/Anti-Inflammatory,1000 mg,normal,23,1.6,3.0,4.23,5.05,947.0,,No
+23,Paracetamol Tablets IP 500 mg [23],Analgesic/Antipyreti c/Anti-Inflammatory,500 mg,normal,235,0.7,0.92,1.06,1.33,130.0,,No
+511,Paracetamol Tablets IP 650 mg [511],Analgesic/Antipyreti c/Anti-Inflammatory,650 mg,normal,515,1.0,1.7,1.9,2.05,324.0,,No
+2188,Paroxetin Prolonged- release Tablets IP 25mg [2188],Central Nervous System (CNS),25 mg,slow,97,4.0,14.3,16.4,19.8,4464.0,,No
+999,Paroxetine Prolonged Release Tablets IP 37.5mg [999],Central Nervous System (CNS),37.5 mg,slow,27,6.4,17.5,21.9,25.6,5580.0,,No
+2189,Paroxetine Prolonged- release Tablets IP 12.5mg [2189],Central Nervous System (CNS),12.5 mg,slow,104,2.5,10.0,12.0,14.71,3420.0,5,Yes
+2210,Perindopril Erbumine 8mg Tablets [2210],Cardiovascular System (CVS),8 mg,normal,3,8.0,13.74,19.0,20.57,3960.0,,No
+253,Pheniramine Maleate Tablets IP 25 mg [253],Anti-Histaminic,25 mg,normal,2,0.33,0.73,1.0,1.27,240.0,,No
+1005,Phenobarbitone Tablets IP 30mg [1005],Central Nervous System (CNS),30 mg,normal,16,0.57,0.8,1.15,1.29,209.0,,No
+1375,Phenobarbitone Tablets IP 60 mg [1375],Central Nervous System (CNS),60 mg,normal,14,0.93,1.5,1.83,2.1,324.0,,No
+327,Phenytoin Tablets IP 100 mg [327],Central Nervous System (CNS),100 mg,normal,47,0.55,1.36,1.52,1.7,350.0,,No
+146,Pioglitazone 15 mg Tablets IP [146],Anti-Diabetic,15 mg,normal,81,0.8,2.4,3.9,5.0,1116.0,41,No
+1009,Pioglitazone Tablets IP 15 mg [1009],Anti-Diabetic,15 mg,normal,81,0.88,2.4,3.9,5.0,1087.0,,No
+147,Pioglitazone Tablets IP 30mg [147],Anti-Diabetic,30 mg,normal,60,1.32,3.57,4.63,7.7,1192.0,,No
+1760,Piracetam Tablet 800 mg [1760],Central Nervous System (CNS),800 mg,normal,150,3.4,8.6,10.5,12.9,2556.0,7,Yes
+1012,Piracetam Tablets 400mg [1012],Central Nervous System (CNS),400 mg,normal,62,1.87,4.5,5.33,7.0,1246.0,,No
+1761,Pirfenidone Tablets IP 200mg [1761],Respiratory,200 mg,normal,12,7.0,20.3,23.07,25.33,5786.0,,No
+707,Piroxicam Dispersible Tablets 10 mg [707],Analgesic/Antipyreti c/Anti-Inflammatory,10 mg,dispersible,1,1.0,4.0,4.0,4.0,1080.0,,No
+708,Piroxicam Dispersible Tablets 20 mg [708],Analgesic/Antipyreti c/Anti-Inflammatory,20 mg,dispersible,99,2.1,3.5,4.7,6.6,936.0,,No
+1382,Prasugrel Tablets IP 10 mg [1382],Cardiovascular System (CVS),10 mg,normal,29,6.6,15.0,19.2,25.0,4536.0,,No
+1763,Prazosin Extended Release Tablets 5mg [1763],Cardiovascular System (CVS),5 mg,slow,22,2.8,10.5,11.65,13.0,3186.0,,No
+1238,Prazosin Hydrochloride Sustained Release Tablets 2.5 mg [1238],Cardiovascular System (CVS),2.5 mg,slow,19,2.0,6.0,8.33,9.5,2279.0,,No
+416,Prazosin Tablets IP 5 mg [416],Cardiovascular System (CVS),5 mg,normal,8,2.05,8.6,11.85,12.9,3527.0,,No
+330,Prednisolone Tablets IP 10 mg [330],Steroids & Hormones,10 mg,normal,31,0.9,0.82,1.02,2.0,43.0,,No
+329,Prednisolone Tablets IP 5 mg [329],Steroids & Hormones,5 mg,normal,31,0.53,0.54,0.69,1.0,58.0,,No
+599,Pregabalin Tablets 75 mg [599],Central Nervous System (CNS),75 mg,normal,38,2.42,7.88,9.55,13.0,2567.0,,No
+1022,Prochlorperazine Maleate Tablets I.P 5mg [1022],Central Nervous System (CNS),5 mg,normal,41,2.0,1.5,2.36,3.96,130.0,,No
+328,Prochlorperazine Tablets IP 5 mg [328],Central Nervous System (CNS),5 mg,normal,41,0.6,1.5,2.36,3.96,634.0,,No
+733,Progesterone Sustained Release Tablets 200 mg [733],Gynaecology,200 mg,slow,45,16.3,29.5,32.5,36.9,5832.0,,No
+485,Promethazine Tablets IP 25 mg [485],Anti-Emetic,25 mg,normal,22,0.7,1.5,2.25,2.9,558.0,,No
+1026,Propranolol Tablets IP 10mg [1026],Cardiovascular System (CVS),10 mg,normal,48,0.55,1.12,1.26,1.4,255.0,,No
+434,Propranolol Tablets IP 40 mg [434],Cardiovascular System (CVS),40 mg,normal,45,0.66,2.3,2.96,3.43,826.0,,No
+1769,Prucalopride Tablet 2 mg [1769],Gastrointestinal (GIT),2 mg,normal,32,12.0,25.0,27.02,29.5,5407.0,,No
+1770,Prucalopride Tablets 1mg [1770],Gastrointestinal (GIT),1 mg,normal,24,9.0,15.0,16.77,18.6,2799.0,,No
+2144,Pyridostigmine Bromide Tablets IP 60mg [2144],Myasthenia Gravis,60 mg,normal,10,7.2,11.21,12.4,15.9,1872.0,,No
+1031,Quetiapine Fumarate Tablets IP 200mg [1031],Central Nervous System (CNS),200 mg,normal,31,6.5,9.32,12.0,12.8,1980.0,,No
+1032,Quetiapine Tablets IP 100mg [1032],Central Nervous System (CNS),100 mg,normal,50,3.63,6.0,6.86,8.0,1164.0,,No
+1384,Quetiapine Tablets IP 25 mg [1384],Central Nervous System (CNS),25 mg,normal,60,1.1,3.0,3.55,4.4,882.0,45,No
+375,Quinine Sulphate Tablets IP 300 mg [375],Anti-Malarial,300 mg,normal,86,3.1,5.02,5.84,6.15,986.0,,No
+2192,Ramipril Tablets IP 10mg [2192],Cardiovascular System (CVS),10 mg,normal,38,2.0,9.6,11.85,13.5,3546.0,,No
+293,Ramipril Tablets IP 2.5 mg [293],Cardiovascular System (CVS),2.5 mg,normal,120,0.77,3.75,4.82,5.4,1459.0,,No
+294,Ramipril Tablets IP 5 mg [294],Cardiovascular System (CVS),5 mg,normal,143,1.0,6.0,7.4,8.6,2304.0,14,Yes
+217,Ranitidine Tablets IP 150 mg [217],Gastrointestinal (GIT),150 mg,normal,134,0.6,0.53,0.72,0.9,42.0,,No
+218,Ranitidine Tablets IP 300 mg [218],Gastrointestinal (GIT),300 mg,normal,42,1.3,0.94,1.28,1.63,-8.0,,No
+2004,Ranolazine Extended Release Tablets 1000mg [2004],Cardiovascular System (CVS),1000 mg,slow,13,7.5,17.0,18.95,24.1,4122.0,,No
+1778,Ranolazine Extended Release Tablets 500mg [1778],Cardiovascular System (CVS),500 mg,slow,44,5.5,10.5,12.85,15.2,2646.0,,No
+1966,Repaglinide Tablet IP 0.5mg [1966],Anti-Diabetic,0.5 mg,normal,22,1.5,5.8,7.7,8.87,2232.0,,No
+1967,Repaglinide Tablet IP 1mg [1967],Anti-Diabetic,1 mg,normal,26,2.5,8.5,10.3,13.7,2808.0,,No
+1968,Repaglinide Tablet IP 2mg [1968],Anti-Diabetic,2 mg,normal,19,3.5,13.4,15.0,22.0,4140.0,,No
+1951,Rifaximin Tablets 200 mg [1951],Antibiotic,200 mg,normal,85,7.0,15.0,16.2,19.0,3312.0,,No
+481,Rifaximin Tablets 400 mg [481],Antibiotic,400 mg,normal,143,20.0,27.6,30.0,34.7,3600.0,,No
+1952,Rifaximin Tablets 550 mg [1952],Antibiotic,550 mg,normal,82,17.0,37.5,39.15,44.9,7974.0,,No
+1957,Risperidone Tablets 1 mg [1957],Central Nervous System (CNS),1 mg,normal,72,0.8,1.21,2.25,3.0,522.0,,No
+1958,Risperidone Tablets 2 mg [1958],Central Nervous System (CNS),2 mg,normal,86,1.0,2.04,3.02,4.13,728.0,50,No
+1042,Risperidone Tablets IP 4mg [1042],Central Nervous System (CNS),4 mg,normal,42,0.9,3.4,4.65,6.59,1350.0,,No
+1780,Rivaroxaban Tablets 10mg [1780],Cardiovascular System (CVS),10 mg,normal,44,7.0,12.0,15.0,22.0,2880.0,,No
+1781,Rivaroxaban Tablets 20mg [1781],Cardiovascular System (CVS),20 mg,normal,34,10.71,20.0,25.0,38.38,5143.0,,No
+2198,Ropinirole Tablets IP 0.5mg [2198],Cardiovascular System (CVS),0.5 mg,normal,9,1.5,5.0,5.96,7.0,1606.0,,No
+2022,Ropinirole Tablets IP 1 mg [2022],Central Nervous System (CNS),1 mg,normal,9,2.0,4.39,6.12,7.5,1483.0,,No
+2023,Ropinirole Tablets IP 2 mg [2023],Central Nervous System (CNS),2 mg,normal,5,3.0,7.77,9.0,14.0,2160.0,,No
+759,Rosuvastatin Tablets IP 10mg [759],Cardiovascular System (CVS),10 mg,normal,610,1.25,9.14,10.9,12.9,3475.0,4,Yes
+418,Rosuvastatin Tablets IP 20 mg [418],Cardiovascular System (CVS),20 mg,normal,398,2.86,15.33,18.9,23.0,5774.0,,No
+1784,Rosuvastatin Tablets IP 40mg [1784],Cardiovascular System (CVS),40 mg,normal,110,4.4,26.3,36.05,44.88,11394.0,,No
+1044,Rosuvastatin Tablets IP 5mg [1044],Cardiovascular System (CVS),5 mg,normal,266,1.32,5.5,6.5,7.6,1865.0,,No
+105,Roxithromycin Tablets IP 150 mg [105],Antibiotic,150 mg,normal,342,2.8,6.0,6.69,7.0,1401.0,,No
+106,Roxithromycin Tablets IP 300 mg [106],Antibiotic,300 mg,normal,11,5.0,12.0,13.0,16.25,2880.0,,No
+1787,S (-) Amlodipine Tablets IP 5mg [1787],Cardiovascular System (CVS),5 mg,normal,27,0.67,3.6,5.5,10.3,1740.0,,No
+427,S(-)Amlodipine Tablets IP 2.5 mg [427],Cardiovascular System (CVS),2.5 mg,normal,26,1.21,2.8,3.97,6.1,995.0,,No
+256,Salbutamol Tablets IP 2mg [256],Respiratory,2 mg,normal,13,0.1,0.2,0.22,0.32,44.0,,No
+260,Salbutamol Tablets IP 4 mg [260],Respiratory,4 mg,normal,9,0.2,0.3,0.54,1.0,122.0,,No
+1799,Saxagliptin tablets (5mg) [1799],Anti-Diabetic,5 mg,normal,5,9.3,43.2,43.21,43.21,12209.0,,No
+25,Serratiopeptidase Tablets IP 10 mg [25],Analgesic/Antipyreti c/Anti-Inflammatory,10 mg,normal,368,1.21,4.5,5.15,5.99,1417.0,,No
+1050,Sertraline Tablets IP 100mg [1050],Central Nervous System (CNS),100 mg,normal,97,2.2,6.88,9.1,11.5,2484.0,,No
+1051,Sertraline Tablets IP 25mg [1051],Central Nervous System (CNS),25 mg,normal,66,1.5,3.0,3.92,5.0,872.0,,No
+1049,Sertraline Tablets IP 50mg [1049],Central Nervous System (CNS),50 mg,normal,161,1.8,3.8,5.3,7.1,1260.0,37,No
+2201,Sevelamer Carbonate Tablets 400mg [2201],Nephrology,400 mg,normal,66,5.5,20.17,22.75,24.8,6210.0,,No
+1108,Sildenafil Tablets IP 100 mg [1108],Urology,100 mg,normal,173,2.5,26.58,29.25,34.44,9630.0,,No
+569,Sildenafil Tablets IP 50 mg [569],Urology,50 mg,normal,135,2.48,16.75,18.0,21.63,5589.0,,No
+2009,Silymarin Tablet 140 mg [2009],Hepato-Protective,140 mg,normal,13,3.0,5.72,8.26,10.0,1894.0,,No
+295,Simvastatin Tablets IP 10mg [295],Cardiovascular System (CVS),10 mg,normal,27,1.1,5.04,6.15,9.88,1820.0,,No
+296,Simvastatin Tablets IP 20mg [296],Cardiovascular System (CVS),20 mg,normal,21,1.6,6.54,8.29,12.5,2407.0,,No
+1803,Sitagliptin Phosphate Tablets IP (100mg) [1803],Anti-Diabetic,100 mg,normal,52,10.0,11.93,13.5,15.0,1260.0,,No
+1804,Sitagliptin Phosphate Tablets IP (50mg) [1804],Anti-Diabetic,50 mg,normal,54,6.0,8.93,9.9,12.9,1404.0,33,No
+2007,Sodium Bicarbonate Tablet 1000 mg [2007],Gastrointestinal (GIT),1000 mg,normal,47,1.5,5.56,6.2,7.0,1692.0,,No
+2006,Sodium Bicarbonate Tablet 500 mg [2006],Gastrointestinal (GIT),500 mg,normal,65,1.0,3.34,3.8,4.3,1008.0,,No
+478,Sodium Picosulphate Tablets 10 mg [478],Gastrointestinal (GIT),10 mg,normal,33,1.1,4.17,5.0,5.9,1404.0,,No
+1401,Sodium Valproate Tablet 200 mg [1401],Central Nervous System (CNS),200 mg,normal,33,1.6,3.0,3.46,3.89,669.0,,No
+1062,Sofosbuvir Tablets 400mg [1062],Hepato-Protective,400 mg,normal,15,157.14,676.89,710.71,731.59,199286.0,,No
+1870,Solifenacin Succinate Tablets IP 10 mg [1870],Urology,10 mg,normal,18,8.0,32.14,36.5,47.8,10260.0,,No
+1869,Solifenacin Succinate Tablets IP 5 mg [1869],Urology,5 mg,normal,34,6.5,21.75,24.9,29.1,6624.0,,No
+449,Spironolactone Tablets IP 25 mg [449],Diuretic,25 mg,normal,7,1.47,2.13,2.36,3.0,320.0,,No
+492,Sulfasalazine Delayed Release Tablets 500mg [492],Gastrointestinal (GIT),500 mg,gastro_resistant,6,2.5,4.36,4.88,6.2,857.0,,No
+570,Tadalafil Tablets IP 20 mg [570],Urology,20 mg,normal,62,4.13,32.0,44.5,55.0,14535.0,,No
+163,Tamoxifen Citrate Tablets IP 10 mg [163],Oncology,10 mg,normal,21,1.1,1.98,2.4,2.78,468.0,,No
+164,Tamoxifen Citrate Tablets IP 20 mg [164],Oncology,20 mg,normal,20,1.6,2.9,3.22,3.58,583.0,,No
+299,Telmisartan Tablets IP 20mg [299],Cardiovascular System (CVS),20 mg,normal,294,1.1,3.4,3.76,4.07,958.0,,No
+300,Telmisartan Tablets IP 40mg [300],Cardiovascular System (CVS),40 mg,normal,935,1.2,6.0,6.5,7.2,1908.0,27,No
+1813,Telmisartan Tablets IP 80mg [1813],Cardiovascular System (CVS),80 mg,normal,220,2.42,9.0,10.21,11.26,2804.0,,No
+1075,Teneligliptin Tablets IP 20mg [1075],Anti-Diabetic,20 mg,normal,337,2.0,9.7,10.5,11.9,3060.0,6,Yes
+2204,Tenofovir Alfenamide Tablets 25mg [2204],Anti-Viral,25 mg,normal,9,20.0,49.6,51.7,52.58,11412.0,,No
+1076,Tenofovir Disoproxil Fumarate Tablets IP 300 mg [1076],Anti-Viral,300 mg,normal,17,19.6,41.1,46.82,49.57,9801.0,,No
+387,Terbinafine Tablets IP 250mg [387],Anti-Fungal,250 mg,normal,469,5.86,15.4,18.57,20.71,4577.0,,No
+1451,Theophylline Prolonged-release Tablets IP 400 mg [1451],Respiratory,400 mg,slow,7,3.0,3.5,4.62,9.5,584.0,,No
+538,Theophylline Tablets 400 mg [538],Respiratory,400 mg,normal,7,2.5,2.73,4.66,5.58,778.0,,No
+332,Thyroxine Sodium Tablets IP 100 mcg [332],Anti-Thyroid,100 mcg,normal,69,0.68,1.19,1.25,1.33,205.0,,No
+1850,Thyroxine Sodium Tablets IP 12.5mcg [1850],Anti-Thyroid,12.5 mcg,normal,17,0.65,1.07,1.22,1.67,204.0,,No
+1853,Thyroxine Sodium Tablets IP 125mcg [1853],Anti-Thyroid,125 mcg,normal,20,0.76,1.49,1.61,1.72,306.0,,No
+1221,Thyroxine Sodium Tablets IP 50mcg [1221],Anti-Thyroid,50 mcg,normal,65,0.55,1.0,1.07,1.2,187.0,,No
+1819,Ticagrelor Tablets IP 90 mg [1819],Cardiovascular System (CVS),90 mg,normal,32,13.0,21.4,24.13,27.5,4006.0,,No
+107,Tinidazole Tablets IP 300 mg [107],Antibiotic,300 mg,normal,11,1.3,1.6,1.7,2.69,144.0,,No
+108,Tinidazole Tablets IP 500 mg [108],Antibiotic,500 mg,normal,19,1.6,2.8,4.19,6.15,932.0,,No
+1081,Tizanidine Tablets I.P 2mg [1081],Analgesic/Antipyreti c/Anti-Inflammatory,2 mg,normal,12,2.2,4.9,7.6,12.2,1944.0,,No
+1980,Tolperisone Tablet 150mg [1980],Central Nervous System (CNS),150 mg,normal,74,3.0,9.5,10.05,11.8,2538.0,8,Yes
+1824,Tolvaptan Tablets 15mg [1824],Diuretic,15 mg,normal,21,21.0,100.0,128.0,140.25,38520.0,,No
+422,Torasemide Tablets IP 10mg [422],Diuretic,10 mg,normal,121,1.13,3.5,4.29,4.9,1136.0,40,No
+1421,Torsemide Tablet 10 mg [1421],Diuretic,10 mg,normal,121,1.13,3.5,4.29,4.9,1136.0,,No
+2138,Torsemide Tablets IP 100mg [2138],Diuretic,100 mg,normal,31,5.0,17.5,24.8,31.6,7128.0,,No
+457,Torsemide Tablets IP 20 mg [457],Diuretic,20 mg,normal,87,1.98,5.5,6.7,8.5,1699.0,,No
+1826,Torsemide Tablets IP 20mg [1826],Diuretic,20 mg,normal,87,2.0,5.5,6.7,8.5,1692.0,,No
+1827,Torsemide Tablets IP 40mg [1827],Urology,40 mg,normal,27,3.33,8.5,13.5,16.0,3660.0,,No
+1828,Torsemide Tablets IP 5mg [1828],Urology,5 mg,normal,38,0.67,2.2,2.88,3.77,799.0,,No
+521,Tramadol Prolonged Release Tablets IP 100 mg [521],Analgesic/Antipyreti c/Anti-Inflammatory,100 mg,slow,42,3.5,9.0,11.97,14.0,3051.0,,No
+28,Tramadol Tablets 50mg [28],Analgesic/Antipyreti c/Anti-Inflammatory,50 mg,normal,50,0.8,4.5,5.05,5.99,1529.0,,No
+301,Tranexamic Acid Tablets IP 500 mg [301],Coagulants,500 mg,normal,100,7.4,12.9,15.48,17.84,2909.0,,No
+1227,Triamcinolone Tablets IP 4mg [1227],Steroids & Hormones,4 mg,normal,12,3.5,3.07,4.13,5.5,225.0,,No
+1088,Trimetazidine Hydrochloride Modified Release Tablets 35 mg [1088],Cardiovascular System (CVS),35 mg,slow,29,2.2,7.1,8.6,12.6,2304.0,,No
+2017,Ulipristal Acetate Tablets 5mg [2017],Gynaecology,5 mg,normal,16,47.5,120.4,129.9,144.9,29664.0,,No
+1833,Ursodeoxycholic Acid Tablets IP 150mg [1833],Hepato-Protective,150 mg,normal,153,6.67,15.45,16.7,19.07,3612.0,,No
+466,Ursodeoxycholic Acid Tablets IP 300 mg [466],Hepato-Protective,300 mg,normal,556,16.06,29.9,33.05,36.5,6116.0,,No
+1834,Valacyclovir Tablets 1000mg [1834],Anti-Viral,1000 mg,normal,15,36.67,60.0,66.67,79.86,10800.0,,No
+746,Valganciclovir Hydrochloride Tablets USP 450 mg [746],Anti-viral,450 mg,normal,27,174.0,391.5,430.0,475.0,92160.0,,No
+2139,Valsartan Tablets IP 40 mg [2139],Cardiovascular System (CVS),40 mg,normal,10,2.0,4.9,6.98,8.6,1793.0,,No
+454,Valsartan Tablets IP 80 mg [454],Cardiovascular System (CVS),80 mg,normal,12,3.63,10.0,14.73,16.53,3998.0,,No
+455,Verapamil Tablets IP 80 mg [455],Cardiovascular System (CVS),80 mg,normal,6,1.4,1.0,1.61,1.74,76.0,,No
+1461,Vildagliptin Tablets IP 50mg [1461],Anti-Diabetic,50 mg,normal,233,2.33,7.0,8.67,9.93,2280.0,16,Yes
+371,Voglibose Tablets IP 0.2 mg [371],Anti-Diabetic,0.2 mg,normal,214,1.21,5.4,6.39,7.3,1865.0,,No
+367,Voglibose Tablets IP 0.3 mg [367],Anti-Diabetic,0.3 mg,normal,246,1.54,7.0,8.4,9.7,2470.0,10,Yes
+2034,Voriconazole Tablets IP 200mg [2034],Anti-Fungal,200 mg,normal,41,87.5,577.1,855.0,900.0,276300.0,,No
+2141,Warfarin Tablets IP 1mg [2141],Anticoagulant,1 mg,normal,3,1.5,1.71,2.59,3.0,394.0,,No
+452,Warfarin Tablets IP 5 mg [452],Cardiovascular System (CVS),5 mg,normal,6,1.8,2.31,2.67,2.97,312.0,,No
+2143,Zinc Sulphate Dispersible Tablets IP 20mg [2143],Supplement/Vitamin/ Mineral,20 mg,dispersible,1,1.0,3.5,3.5,3.5,900.0,,No
+1105,Zolpidem Tablets IP 10mg [1105],Central Nervous System (CNS),10 mg,normal,101,1.8,6.21,7.0,8.55,1872.0,28,No
