@@ -22,7 +22,7 @@ Jan Aushadhi is the Indian government's low-price medicine scheme. Many families
 | Random pairs I looked up | 100: 62 right, 1 wrong, 37 could not be verified |
 | AI suggestions I rejected | 19.6% (11 of 56) |
 
-The 36 unverified pairs are not in the accuracy. One wrong match was Xonift: the data said "tablets", but pharmacy sites sell it as a slow-release tablet. Only a check outside the data could find that.
+The 37 unverified pairs are not in the accuracy. One wrong match was Xonift: the data said "tablets", but pharmacy sites sell it as a slow-release tablet. Only a check outside the data could find that.
 
 ![Data quality](images/page3_data_quality.png)
 
