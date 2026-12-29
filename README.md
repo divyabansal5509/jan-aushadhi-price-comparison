@@ -38,7 +38,7 @@ Price lists -> Python cleaning -> SQL matching -> AI for unclear names -> my han
 | 2. Clean 253,973 branded products the same way | Python, pandas | `notebooks/02_clean_brand.ipynb` |
 | 3. Match, calculate savings and rank | SQL (SQLite) | `notebooks/03_match.ipynb` |
 | 4. Check 100 random pairs by hand | Python, Excel | `notebooks/04_hand_check.ipynb` |
-| 5. Family savings calculator | Excel | `excel/family_calculator.xlsx` |
+| 5. Family savings calculator | Excel | `data/interim/family_calculator.xlsx` |
 | 6. Three-page report | Power BI | `powerbi/jan_aushadhi_savings.pbix` |
 
 ## Decisions I made
